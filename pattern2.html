@@ -362,6 +362,65 @@ section,.footer{background-image:none}
 .lineup .model-catch{font-size:17px;margin-top:14px}
 .lineup .model-text{font-size:14px;line-height:2;letter-spacing:.03em}
 @media (max-width:768px){.lineup-list{grid-template-columns:1fr;gap:32px}.lineup .model{padding:20px 20px 24px}.lineup .model-name{font-size:22px}}
+/* 12/3 木漏れ日の陽だまり：水色→あたたかい白＋淡い光・葉の緑を少しだけ */
+:root{--bg:#FDFBF7;--bg-sub:#F6F1E8;--white:#FFFFFF;--ink:#3A3632;--ink-sub:#6A635A;--line:#E7E0D4;--green:#5E6B52;--leaf:#8C9A7C;--sun:#FAF4E9}
+body{background:var(--bg)}
+.header{background:rgba(253,251,247,.9)}
+.concept,.details{background:var(--bg)}
+.must{background:var(--bg-sub)}
+.lineup .must{background:#fff}
+/* 光が差し込む：左上から淡い陽だまり */
+.concept{background:radial-gradient(ellipse 90% 900px at 0% 0%,var(--sun) 0%,rgba(250,244,233,0) 100%),var(--bg)}
+.details{background:radial-gradient(ellipse 90% 900px at 100% 0%,var(--sun) 0%,rgba(250,244,233,0) 100%),var(--bg)}
+.lineup{background:linear-gradient(to bottom,var(--bg) 0,var(--bg-sub) 240px,var(--bg-sub) calc(100% - 200px),var(--bg) 100%)}
+.cta{background:linear-gradient(to bottom,var(--bg) 0,var(--bg) 45%,var(--sun) 100%)}
+.concept::after,.details::after{color:#F1EADD}
+.lineup::after{color:#EDE5D7}
+.lineup .model{box-shadow:0 2px 18px rgba(110,90,60,.07)}
+.sec-label{color:var(--leaf)}
+.model-more summary{color:var(--green)}
+.fv-copy{background:var(--bg)}
+.band-copy,.band-copy.fade,.band-copy.fade.is-show{color:var(--ink)}
+@media (max-width:768px){
+  .band-copy,.band-copy.fade,.band-copy.fade.is-show{background:var(--bg)}
+  /* 大きい英字は写真・見出しにかけない：セクションの右上に小さめで置き、中身はその下から */
+  .concept::after,.lineup::after,.details::after{font-size:56px;top:22px;left:auto;right:-6px}
+  .concept,.lineup,.details{padding-top:96px}
+  .fv-copy,.fv-slide--man .fv-copy,.fv-slide--woman .fv-copy{padding-bottom:40px}
+}
+/* 12/3 木漏れ日の影：写真ではなく背景に。角からうっすら・ゆっくり揺れる */
+.concept::before,.details::before,.cta::before,.komorebi::before{
+  content:"";position:absolute;z-index:0;pointer-events:none;
+  width:900px;height:900px;
+  background:url("images/relaxis_komorebi_800_800.svg") center/cover no-repeat;
+  opacity:.32;mix-blend-mode:multiply;
+  -webkit-mask-image:radial-gradient(circle at var(--kx,0%) var(--ky,0%),#000 0%,rgba(0,0,0,.5) 35%,transparent 65%);
+  mask-image:radial-gradient(circle at var(--kx,0%) var(--ky,0%),#000 0%,rgba(0,0,0,.5) 35%,transparent 65%);
+  animation:komorebi 14s ease-in-out infinite alternate;
+}
+.concept::before{top:-120px;left:-160px;--kx:15%;--ky:15%}
+.details::before{top:-120px;right:-160px;--kx:85%;--ky:15%;transform:scaleX(-1)}
+.cta::before{bottom:-200px;right:-200px;--kx:80%;--ky:80%}
+@keyframes komorebi{
+  0%{translate:0 0;rotate:0deg;opacity:.26}
+  50%{opacity:.34}
+  100%{translate:14px 8px;rotate:1.5deg;opacity:.28}
+}
+@media (max-width:768px){
+  .concept::before,.details::before,.cta::before,.komorebi::before{width:560px;height:560px}
+  .concept::before{top:-80px;left:-140px}
+  .details::before{top:-80px;right:-140px}
+  .cta::before{bottom:-140px;right:-160px}
+  /* FV下の文字エリアにも */
+  .fv-copy,.fv-slide--man .fv-copy,.fv-slide--woman .fv-copy{position:relative;overflow:hidden;left:auto;right:auto}
+  .fv-copy>*{position:relative;z-index:1}
+  .fv-copy::before{content:"";position:absolute;z-index:0;pointer-events:none;width:520px;height:520px;top:-60px;right:-200px;
+    background:url("images/relaxis_komorebi_800_800.svg") center/cover no-repeat;opacity:.28;mix-blend-mode:multiply;
+    -webkit-mask-image:radial-gradient(circle at 75% 25%,#000 0%,rgba(0,0,0,.5) 35%,transparent 65%);
+    mask-image:radial-gradient(circle at 75% 25%,#000 0%,rgba(0,0,0,.5) 35%,transparent 65%);
+    animation:komorebi 14s ease-in-out infinite alternate}
+}
+@media (prefers-reduced-motion:reduce){.concept::before,.details::before,.cta::before,.fv-copy::before{animation:none}}
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #F3EEE6; display: flex; align-items: center; justify-content: center; padding: 20px; }

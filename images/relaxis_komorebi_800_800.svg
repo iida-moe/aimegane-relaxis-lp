@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <!-- 木漏れ日の影（葉のすき間から光がこぼれる模様）・背景用 -->
+  <filter id="k" x="0" y="0" width="100%" height="100%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.009 0.014" numOctaves="4" seed="23" result="n"/>
+    <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.38  0 0 0 0 0.41  0 0 0 0 0.32  4 0 0 0 -1.75" result="m"/>
+    <feComponentTransfer in="m" result="c"><feFuncA type="table" tableValues="0 0.6 0.8 0.85"/></feComponentTransfer>
+    <feGaussianBlur in="c" stdDeviation="11"/>
+  </filter>
+  <rect width="800" height="800" filter="url(#k)"/>
+</svg>
