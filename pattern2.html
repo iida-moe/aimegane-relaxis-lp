@@ -370,6 +370,104 @@ section,.footer{background-image:none}
   /* 男性の帯は切り抜かずに全体を見せる（4:3だと顔がアップすぎ）・12/3 引きの窓辺の写真に差しかえ */
   .band--left img{aspect-ratio:4/3;object-position:82% center}
 }
+/* 12/3 Concept を読みやすく：行間・字間を詰める／本文を少し濃く／大きい英字は見出しにかけない */
+.concept .concept-body .concept-catch{font-size:26px;letter-spacing:.06em;line-height:1.75}
+.concept .concept-body .lead{color:#454B51;line-height:2.05;letter-spacing:.03em}
+.concept .concept-body .lead p+p{margin-top:1.1em}
+.concept::after{top:auto;bottom:-28px;color:#F0F3F6}
+@media (max-width:768px){
+  .concept .concept-body .concept-catch{font-size:20px;letter-spacing:.05em;line-height:1.8}
+  .concept .concept-body .lead{line-height:2}
+  .concept::after{top:22px;bottom:auto}
+}
+/* ===== 12/3 リラックス系の配置：①FV＝写真いっぱい＋文字を上に ②Concept＝1画面1メッセージ ===== */
+/* ① FV（スマホ）：写真を縦いっぱいに、文字は写真の下の方にそっと乗せる */
+@media (max-width:768px){
+  .fv{position:relative;height:100svh;min-height:560px;max-height:none}
+  .fv-slide{position:absolute;inset:0;display:block;opacity:0;transition:opacity 1.6s ease}
+  .fv-slide.is-active{opacity:1;animation:none}
+  .fv-slide img{width:100%;height:100%;aspect-ratio:auto;margin-top:0;object-fit:cover}
+  .fv-slide--man img{object-position:76% center}
+  .fv-slide--woman img{object-position:28% center}
+  .fv-slide::after{content:"";position:absolute;inset:auto 0 0 0;height:52%;pointer-events:none;
+    background:linear-gradient(to top,rgba(255,255,255,.92) 0%,rgba(255,255,255,.7) 40%,rgba(255,255,255,0) 100%)}
+  .fv-copy,.fv-slide--man .fv-copy,.fv-slide--woman .fv-copy{
+    position:absolute;left:0;right:0;bottom:92px;top:auto;transform:none;z-index:2;
+    padding:0 28px;background:none;text-align:center}
+  .fv-brand{font-size:40px}
+  .fv-catch{margin-top:14px;font-size:17px}
+  .fv-scroll{display:block;bottom:14px}
+  .fv-scroll::after{height:28px;margin-top:6px}
+}
+/* ① FV（PC）：ヘッダーの下から写真を始めて、頭が切れないように上ぞろえ */
+@media (min-width:769px){
+  .fv{margin-top:84px;height:calc(100vh - 84px);max-height:54vw;min-height:520px}
+  .fv-slide--man img{object-position:70% top}
+  .fv-slide--woman img{object-position:30% top}
+}
+/* ③ 一日の流れ：写真＋うすい白＋細い線と点（参考：風景に言葉をつなぐ線） */
+.dayflow{position:relative;height:min(78vh,680px);min-height:440px;padding:0;overflow:hidden;background:#fff}
+.dayflow-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% center}
+.dayflow::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(to bottom,rgba(255,255,255,.55),rgba(255,255,255,.35) 50%,rgba(255,255,255,.6))}
+.dayflow-inner{position:relative;z-index:2;height:100%;max-width:1080px;margin:0 auto;padding:72px 40px 56px;display:flex;flex-direction:column}
+.dayflow-inner.fade{transform:none}
+.dayflow-copy{font-family:"Shippori Mincho",serif;font-size:clamp(22px,2.2vw,30px);letter-spacing:.2em;line-height:2;color:var(--ink);text-align:center}
+.dayflow-map{position:relative;flex:1;margin-top:24px}
+.dayflow-line{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.dayflow-line{clip-path:inset(0 100% 0 0);transition:clip-path 2.6s ease}
+.dayflow-inner.is-show .dayflow-line{clip-path:inset(0 0 0 0)}
+.dayflow-line polyline{fill:none;stroke:rgba(47,51,55,.55);stroke-width:1;vector-effect:non-scaling-stroke}
+/* PCは写真の右側（明るい窓）にまとめて、人物にかけない */
+@media (min-width:769px){
+  .dayflow-inner{max-width:none;margin:0;padding:80px 6vw 64px 50%}
+}
+/* 12/3 線と点（朝・仕事の日…）はやめる→右側に言葉だけ（句読点なし） */
+.dayflow::before{background:linear-gradient(to right,rgba(255,255,255,0) 40%,rgba(255,255,255,.45) 100%)}
+.dayflow-inner{justify-content:center}
+@media (min-width:769px){.dayflow-inner{align-items:flex-end;padding:0 9vw 0 50%}}
+@media (max-width:768px){
+  .dayflow::before{background:linear-gradient(to right,rgba(255,255,255,0) 30%,rgba(255,255,255,.6) 100%)}
+  .dayflow-inner{align-items:flex-end;padding:0 24px}
+  .dayflow-copy{writing-mode:vertical-rl;text-align:start;letter-spacing:.3em;font-size:19px}
+}
+.dayflow-pt{position:absolute;left:var(--x);top:var(--y);width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;
+  background:#fff;box-shadow:0 0 0 1px rgba(47,51,55,.55),0 0 10px rgba(255,255,255,.9);
+  opacity:0;transition:opacity 1s ease var(--d)}
+.dayflow-inner.is-show .dayflow-pt{opacity:1}
+.dayflow-label{position:absolute;left:50%;top:18px;transform:translateX(-50%);white-space:nowrap;
+  font-size:15px;letter-spacing:.16em;color:var(--ink);text-shadow:0 0 8px rgba(255,255,255,.9)}
+.dayflow-pt--up .dayflow-label{top:auto;bottom:18px}
+@media (max-width:768px){
+  .dayflow{height:auto;min-height:0;aspect-ratio:3/4}
+  .dayflow-bg{object-position:32% center}
+  .dayflow-inner{padding:48px 20px 40px}
+  .dayflow-copy{font-size:18px;letter-spacing:.16em}
+  .dayflow-label{font-size:14px;letter-spacing:.1em;top:14px}
+  .dayflow-pt--up .dayflow-label{bottom:14px}
+}
+@media (prefers-reduced-motion:reduce){.dayflow-line{transition:none;clip-path:none}.dayflow-pt{transition:none}}
+/* ② Concept：写真なし。やわらかい背景の上に、言葉を1つずつ */
+.concept{padding:180px 24px;text-align:center;background:#EEF6F7}
+.concept::after{display:none}
+.concept-bg{position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse 60% 40% at 18% 22%,rgba(255,255,255,.95),rgba(255,255,255,0) 70%),
+    radial-gradient(ellipse 55% 45% at 82% 70%,rgba(255,255,255,.85),rgba(255,255,255,0) 70%),
+    radial-gradient(ellipse 70% 50% at 70% 15%,rgba(178,222,226,.55),rgba(178,222,226,0) 70%),
+    radial-gradient(ellipse 60% 60% at 20% 85%,rgba(190,228,231,.6),rgba(190,228,231,0) 70%),
+    linear-gradient(160deg,#E4F3F4 0%,#F4FAFA 45%,#DDEFF1 100%)}
+.concept-flow{position:relative;z-index:1;max-width:640px}
+.concept-flow .sec-label{color:var(--ink-sub)}
+.concept-flow .concept-catch{margin-top:20px;font-size:28px;letter-spacing:.08em;line-height:1.9}
+.concept-line{margin-top:120px;font-size:17px;line-height:2.1;letter-spacing:.06em;color:#3F464C}
+.concept-line--last{font-family:"Shippori Mincho",serif;font-size:22px;letter-spacing:.12em;color:var(--ink)}
+@media (max-width:768px){
+  .concept{padding:120px 28px}
+  .concept-flow .concept-catch{font-size:21px;letter-spacing:.05em;line-height:1.85}
+  .concept-line{margin-top:96px;font-size:16px;line-height:2.05;letter-spacing:.04em}
+  .concept-line--last{font-size:19px}
+}
+
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #F3EEE6; display: flex; align-items: center; justify-content: center; padding: 20px; }
@@ -432,7 +530,7 @@ section,.footer{background-image:none}
     </div>
   </div>
   <div class="fv-slide fv-slide--woman">
-    <img src="images/relaxis_fv-woman_1408_768.png" alt="窓辺のソファでくつろぐ女性">
+    <img src="images/relaxis_fv-woman-glasses_1408_768.png" alt="Re0002をかけて窓辺のソファでくつろぐ女性">
     <div class="fv-copy">
       <p class="fv-brand">Relaxis<small>EYEWEAR</small></p>
       <p class="fv-catch">リラックスとリカバリーを、<br>日常の軸に。</p>
@@ -443,19 +541,14 @@ section,.footer{background-image:none}
 
 <!-- コンセプト（ブランドステートメント） -->
 <section class="concept" id="concept">
-  <div class="inner">
-   <div class="concept-row">
-    <figure class="concept-photo fade"><img src="images/relaxis_scene-woman-glasses_1408_768.png" alt="Re0002をかけて窓辺で微笑む女性"></figure>
-    <div class="concept-body">
+  <!-- 12/3 1画面1メッセージ：やわらかい背景の上に言葉だけ。背景画像は仮（CSSのゆらぎ）→Gemini画像に差しかえ予定 -->
+  <div class="concept-bg" aria-hidden="true"></div>
+  <div class="inner concept-flow">
     <p class="sec-label en fade">CONCEPT</p>
-    <h2 class="concept-catch fade"><span class="nb">一日中かけるメガネだから、</span><br><span class="nb">リラックスとリカバリーの</span><span class="nb">ことも考えたい。</span></h2>
-    <div class="lead fade">
-      <p><span class="nb">Relaxis（リラクシス）は、</span><span class="nb">「Relax（リラックス）」と</span><span class="nb">「Axis（軸）」を合わせた名前です。</span></p>
-      <p><span class="nb">朝から夜まで、</span><span class="nb">毎日かけているメガネ。</span><br><span class="nb">その毎日の軸に、</span><span class="nb">リラックスとリカバリーという</span><span class="nb">考え方を取り入れたい。</span></p>
-      <p><span class="nb">仕事の日も、休日も。</span><span class="nb">いつもの自分のままで。</span></p>
-    </div>
-    </div>
-   </div>
+    <h2 class="concept-catch fade"><span class="nb">一日中かけるメガネだから、</span><br><span class="nb">リラックスとリカバリーの</span><br><span class="nb">ことも考えたい。</span></h2>
+    <p class="concept-line fade"><span class="nb">Relaxis（リラクシス）は、</span><br><span class="nb">「Relax（リラックス）」と</span><br><span class="nb">「Axis（軸）」を合わせた名前です。</span></p>
+    <p class="concept-line fade"><span class="nb">朝から夜まで、</span><span class="nb">毎日かけているメガネ。</span><br><span class="nb">その毎日の軸に、</span><br><span class="nb">リラックスとリカバリーという</span><br><span class="nb">考え方を取り入れたい。</span></p>
+    <p class="concept-line concept-line--last fade"><span class="nb">仕事の日も、休日も。</span><br><span class="nb">いつもの自分のままで。</span></p>
   </div>
 </section>
 
@@ -514,10 +607,13 @@ section,.footer{background-image:none}
 </section>
 
 <!-- ひと息（写真＋言葉） -->
-<div class="band band--right">
-  <img src="images/relaxis_scene-book_1408_768.png" alt="本を読む女性">
-  <p class="band-copy fade">仕事の日も、休日も。</p>
-</div>
+<!-- 12/3 ③一日の流れ：写真の上に細い線と点で「朝→仕事の日→休日→夜」をつなぐ（言葉はPDFから） -->
+<section class="dayflow">
+  <img class="dayflow-bg" src="images/relaxis_scene-book_1408_768.png" alt="本を読む女性">
+  <div class="dayflow-inner fade">
+    <p class="dayflow-copy">仕事の日も　休日も</p>
+  </div>
+</section>
 
 
 <!-- ディテール（提供価値の4つの柱） -->
