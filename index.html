@@ -653,6 +653,28 @@ body{font-feature-settings:normal}
 .footer-company{margin-top:20px;font-size:11px;line-height:1.9;color:var(--ink-sub);letter-spacing:.02em}
 .footer-company a{color:inherit}
 .footer--co small{margin-top:12px;font-family:inherit;font-size:11px;letter-spacing:.04em}
+/* 12/7 カードの＋は丸なし・線だけで右上の角に（押せる範囲は36pxのまま） */
+.model-open{width:36px;height:36px;right:-10px;top:-10px;border:none;background:none}
+.model-open::before,.model-open::after{width:14px;background:#8A949C}
+.model-open::after{transform:translate(-50%,-50%) rotate(90deg)}
+/* 12/7 「仕事の日も 休日も」は1行で、肩の右・ソファの上あたりに */
+.band-copy--v{top:58%;right:22px;white-space:nowrap;letter-spacing:.14em}
+/* 12/7 写真を増やして「間」のあるLPに：Conceptの下に男性の写真／CTAの上は男女2枚を段ちがいに／セクションの上下をゆったり */
+.concept-photo{margin:56px -24px 0}
+.concept-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:78% center;
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 20%,#000 80%,transparent 100%);
+  mask-image:linear-gradient(to bottom,transparent 0%,#000 20%,#000 80%,transparent 100%)}
+.concept{padding-bottom:24px}
+.sec.lineup,.sec.details,.sec.cta{padding-top:112px;padding-bottom:120px}
+.detail{margin-top:104px}
+.duo{position:relative;margin:0 -24px 72px}
+.duo figure{margin:0}
+.duo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px}
+.duo-a{width:66%}
+.duo-a img{object-position:62% center}
+.duo-b{width:58%;margin:-18% 0 0 auto !important;position:relative}
+.duo-b img{object-position:38% center;outline:8px solid #fff}
+.duo-b.fade{transition-delay:.3s}
 </style>
 <!-- 12/4 Adobe Fonts（Webプロジェクト「Relaxis」）：DNP 秀英角ゴシック銀 L=400 / M=500 / B=600 -->
 <script>(function(d){var config={kitId:'ohs7zvf',scriptTimeout:3000,async:true},h=d.documentElement,t=setTimeout(function(){h.className=h.className.replace(/\bwf-loading\b/g,'')+' wf-inactive';},config.scriptTimeout),tk=d.createElement('script'),f=false,s=d.getElementsByTagName('script')[0],a;h.className+=' wf-loading';tk.src='https://use.typekit.net/'+config.kitId+'.js';tk.async=true;tk.onload=tk.onreadystatechange=function(){a=this.readyState;if(f||a&&a!='complete'&&a!='loaded')return;f=true;clearTimeout(t);try{Typekit.load(config)}catch(e){}};s.parentNode.insertBefore(tk,s)})(document);</script>
@@ -738,8 +760,8 @@ body{font-feature-settings:normal}
       <p class="fv-partner"><img src="images/logo-aimegane-trim.png" alt="アイメガネ"><span class="x">×</span><img src="images/logo-phiten.png" alt="phiten"></p>
     </div>
     <nav class="tabs">
-      <a href="#lineup">LINE UP</a>
       <a href="#concept">CONCEPT</a>
+      <a href="#lineup">LINE UP</a>
       <a href="#details">DETAILS</a>
     </nav>
   </div>
@@ -748,11 +770,12 @@ body{font-feature-settings:normal}
   <section class="sec concept" id="concept">
     <div class="cfx" aria-hidden="true"><div class="cfx-in"><span class="cfx-bg cfx-bg--1 is-on"></span></div><span class="cfx-fade cfx-fade--t"></span><span class="cfx-fade cfx-fade--b"></span></div>
     <div class="sec-head"><p class="sec-label en fade">Concept</p></div>
-    <h2 class="concept-catch fade"><span class="nb">一日中かけるメガネだから、</span><br><span class="nb">リラックスとリカバリーのことも考えたい。</span></h2>
+    <h2 class="concept-catch fade"><span class="nb">一日中かけるメガネだから</span><br><span class="nb">リラックスとリカバリーのことも考えたい</span></h2>
     <div class="concept-story fade">
       <p>Relaxis（リラクシス）は、<br>「Relax（リラックス）」と「Axis（軸）」を<br>合わせた名前です。</p>
     </div>
     <p class="concept-axis fade" aria-hidden="true">Relax<span>+</span>Axis</p>
+    <figure class="concept-photo fade"><img src="images/relaxis_fv-man-glasses_1698_926.png" alt="メガネをかけて窓辺でコーヒーを飲む男性"></figure>
   </section>
 
   <!-- ラインナップ -->
@@ -799,7 +822,7 @@ body{font-feature-settings:normal}
   <!-- ひと息（写真＋言葉） -->
   <div class="band">
     <img class="fade band-img" src="images/relaxis_scene-book-glasses_1408_768.png" alt="メガネをかけて本を読む女性">
-    <p class="band-copy band-copy--v fade">仕事の日も、<br>休日も。</p>
+    <p class="band-copy band-copy--v fade">仕事の日も　休日も</p>
   </div>
 
   <!-- ディテール（提供価値の4つの柱） -->
@@ -807,7 +830,7 @@ body{font-feature-settings:normal}
     <div class="sec-head">
       <p class="sec-label en fade">Details</p>
       <p class="sec-lead fade">見た目は、いつもの上品なクラシック。</p>
-      <h2 class="sec-title fade">その内側に、<br>リカバリーサポートを。</h2>
+      <h2 class="sec-title fade">その内側に<br>リカバリーサポートを</h2>
     </div>
 
     <div class="detail fade">
@@ -828,7 +851,7 @@ body{font-feature-settings:normal}
       <div class="detail-img detail-img--tall"><img src="images/relaxis_detail-tip_1536_2730.png" alt="ファイテンのロゴが入った耳にかかる部分"></div>
       <p class="detail-num">03</p>
       <h3 class="detail-title"><span class="nb">かける</span><span class="nb">リカバリーサポート</span></h3>
-      <p class="detail-text">メガネが顔に触れるのは、鼻あて（ノーズパッド）と、耳にかかる先端部分の2か所です。この2か所に採用した「ミクロチタンボール」は、世界のトップアスリートからも信頼を集める技術です。身に着けることで、お顔回りのリラックスとリカバリーをサポートします。</p>
+      <p class="detail-text">メガネが顔に触れる、鼻あてと耳にかかる先端部分。この2か所に、世界のトップアスリートからも信頼を集める「ミクロチタンボール」を採用しています。</p>
       <div class="must">
         <p>・本商品はファイテン社の独自技術を取り入れたコラボレーション商品です。</p>
         <p>・この商品のノーズパッドおよびモダン部分にファイテン社の水溶化メタル技術を採用しており、この技術を用いた商品を身に着けることでカラダのリラックスとリカバリーをサポートします。</p>
@@ -840,9 +863,12 @@ body{font-feature-settings:normal}
 
   <!-- CTA -->
   <section class="sec cta" id="shop">
-    <figure class="photo-bleed photo-bleed--woman fade"><img src="images/relaxis_scene-woman-up-re0002_1376_768.png" alt="Re0002をかけてほほえむ女性"></figure>
-    <p class="cta-lead fade">いつもの自分のままで。</p>
-    <h2 class="cta-title fade">日常の軸に、<br>リカバリーサポート。</h2>
+    <div class="duo">
+      <figure class="duo-a fade"><img src="images/relaxis_scene-man-glasses-v2_1376_768.png" alt="メガネをかけた男性の横顔"></figure>
+      <figure class="duo-b fade"><img src="images/relaxis_scene-woman-up-re0002_1376_768.png" alt="Re0002をかけてほほえむ女性"></figure>
+    </div>
+    <p class="cta-lead fade">いつもの自分のままで</p>
+    <h2 class="cta-title fade">日常の軸に<br>リカバリーサポート</h2>
     <p class="cta-text fade">店頭では、アイメガネのスタッフが<br>お顔に合わせて、かけ具合を<br>丁寧に調整いたします。</p>
     <div class="cta-btns fade">
       <a class="btn btn--main" href="#">お近くの店舗をさがす</a>
