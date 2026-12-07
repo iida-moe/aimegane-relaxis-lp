@@ -539,7 +539,121 @@ body{font-feature-settings:"palt"}
 .fv-title .fv-brand small{font-family:"Jost",sans-serif;font-size:10px;letter-spacing:.6em;margin-top:6px}
 .fv-title .fv-catch{font-size:14px;letter-spacing:.12em;line-height:2;margin-top:16px}/* 12/7 Concept：本文も中央ぞろえにそろえる（見出し・名前・本文すべて中央） */
 .concept .concept-body{width:auto}
-.concept .concept-body p{text-align:center}</style>
+.concept .concept-body p{text-align:center}/* 12/7 Concept：あとの男性写真（FVと同じ）はやめて、水面→白でLINE UPへ。文は1つの流れに（v13の長文から） */
+.cfx{overflow:clip}
+.concept-story{margin-top:36px;text-align:center;font-size:15px;line-height:2.1;letter-spacing:.06em;color:var(--ink-sub)}
+.concept-story p+p{margin-top:1.6em}
+.concept-story .key{font-size:1.15em;color:var(--ink);letter-spacing:.04em}/* 12/7 Concept：左ぞろえ（Iさんの見本）。見出しは大きく、本文はひとかたまりの文章に */
+.concept .sec-head{text-align:left}
+.concept .sec-head::before{display:none}
+.concept .sec-label{flex-direction:row;align-items:center;justify-content:flex-start;gap:14px}
+.concept .sec-label::after{width:32px;height:1px}
+.concept .concept-catch{margin-top:24px;text-align:left;font-size:24px;font-weight:500;line-height:1.6;letter-spacing:.04em}
+.concept .concept-story{margin-top:24px;text-align:left;font-size:15px;line-height:2;letter-spacing:.04em}/* 12/7 Concept左ぞろえで確定：LINE UPまでの白い空きを少し詰める */
+.concept{padding-bottom:48px}/* 12/7 FVとCONCEPTのあいだを詰める */
+.concept{padding-top:32px}/* 12/7 Conceptの見出しは2行に（「ことも考えたい。」だけの3行目をなくす）→1行に入る18px。LINE UPは見出しなし（ラベルだけ） */
+.concept .concept-catch{font-size:18px;line-height:1.9;letter-spacing:.02em}/* 12/7 LINE UP：カードは写真・品番・色だけ。写真（または＋）をタップでモーダル（大きい写真＋紹介文） */
+.lu .model-more{display:none}
+.lu .model-img{position:relative;cursor:pointer}
+.model-open{position:absolute;right:0;top:0;width:30px;height:30px;border-radius:50%;border:1px solid #D5DDE3;background:#fff;cursor:pointer;padding:0}
+.model-open::before,.model-open::after{content:"";position:absolute;left:50%;top:50%;width:10px;height:1px;background:var(--ink);transform:translate(-50%,-50%)}
+.model-open::after{transform:translate(-50%,-50%) rotate(90deg)}
+.lu .model-head{cursor:pointer}
+/* 色ボタン：JINSのようにシンプルに（小さい丸・番号と説明の線はなし） */
+.lu .colors-label{display:none}
+.swatches{gap:12px;margin-top:0}
+.sw{width:20px;height:20px}
+.sw::before{inset:-4px}
+.sw--shippo::after,.sw-no{display:none}
+.sw-name{margin-top:14px;min-height:0}
+/* モーダル */
+.mdl{border:none;padding:0;width:min(92vw,560px);max-height:90vh;max-height:90svh;border-radius:4px;background:#fff;color:var(--ink);overflow:auto}
+.mdl::backdrop{background:rgba(47,51,55,.45)}
+.mdl[open]{animation:mdlIn .35s ease}
+@keyframes mdlIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.mdl-close{position:sticky;top:0;margin-left:auto;display:block;width:48px;height:48px;border:none;background:none;cursor:pointer;z-index:2}
+.mdl-close::before,.mdl-close::after{content:"";position:absolute;left:50%;top:50%;width:18px;height:1px;background:var(--ink);transform:translate(-50%,-50%) rotate(45deg)}
+.mdl-close::after{transform:translate(-50%,-50%) rotate(-45deg)}
+.mdl-in{padding:0 24px 32px;margin-top:-24px}
+.mdl .model-img{aspect-ratio:16/9;margin:0 -8px}
+.mdl .model-img img{width:100%;height:100%;object-fit:contain}
+.mdl .model-head{margin-top:12px}
+.mdl .model-colors{margin-top:18px;padding-top:0}
+.mdl .model-catch{margin-top:24px;font-size:16px;letter-spacing:.06em;line-height:1.8}
+.mdl .model-text{margin-top:10px;font-size:14px;line-height:2;color:var(--ink-sub)}.mdl{position:fixed;inset:0;margin:auto;height:fit-content}
+.mdl .swatches{margin-top:16px}/* 12/7 文章は文字詰め（palt）をやめる：「、」「。」が半分に詰まって字体が変に見えるため。見出しだけ詰める */
+body{font-feature-settings:normal}
+.sec-title,.concept-catch,.fv-catch,.cta-title,.model-catch{font-feature-settings:"palt"}.lead,.lead p,.detail-text,.cta-text,.model-text,.concept-story,.lineup-note,.must{letter-spacing:.01em}/* 12/7 FVの最初の画面に下のセクション（CONCEPT）を見せない：FVを画面の高さいっぱいに */
+.fv{min-height:100vh;min-height:100svh}
+@media (min-width:769px){
+  .fv-slides{aspect-ratio:auto;height:calc(100vh - 48px);height:calc(100svh - 48px)}
+}@media (max-width:768px){
+  /* スマホは写真を画面の高さに合わせて伸ばす（下のロゴ・タブまでで1画面） */
+  .fv-slides{aspect-ratio:auto;height:max(calc(100vw * 540 / 375), calc(100vh - 124px));height:max(calc(100vw * 540 / 375), calc(100svh - 124px))}
+}/* 12/7 Concept：水面の背景はやめて白に（短くなって 白→水面→白 がせわしないため）。水面は最後のCTAだけ */
+.concept .cfx{display:none}
+.concept-story{font-feature-settings:"palt"}/* 12/7 モーダルの写真：上下の白い余白を切って横長に（メガネが大きく見えるように） */
+.mdl .model-img{aspect-ratio:2.4/1;margin:0 -8px}
+.mdl .model-img img{object-fit:cover;object-position:50% 55%}
+.mdl .model-head{margin-top:20px}
+/* 12/7 スマホ：右下に「お近くの店舗をさがす」をずっと出す（FVを過ぎたら出る・最後のCTAが見えたら消える） */
+.float-shop{display:none}
+@media (max-width:768px){
+  .float-shop{display:block;position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:50;padding:13px 20px;background:#2F3337;color:#fff;font-size:13px;letter-spacing:.08em;text-decoration:none;border-radius:2px;box-shadow:0 6px 20px rgba(47,51,55,.18);opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .4s ease,transform .4s ease}
+  .float-shop.is-show{opacity:1;transform:none;pointer-events:auto}
+}/* 12/7 本を読む女性：上のふちをバツっと切らずに白から溶かす＋スクロールでふわっと浮かび上がる */
+.band img{
+  -webkit-mask-image:linear-gradient(to left,transparent 0%,#000 40%),linear-gradient(to bottom,transparent 0%,#000 26%,#000 78%,transparent 100%);
+  mask-image:linear-gradient(to left,transparent 0%,#000 40%),linear-gradient(to bottom,transparent 0%,#000 26%,#000 78%,transparent 100%)}
+.band-img.fade{transform:translateY(40px);transition:opacity 1.8s ease,transform 1.8s ease}
+.band-img.fade.is-show{transform:none}/* 12/7 見出しラベルはCONCEPTと同じ「左寄せ＋横線」にそろえる（LINE UP・DETAILS）。CTAだけ中央 */
+.lineup .sec-head,.details .sec-head{text-align:left}
+.lineup .sec-head::before,.details .sec-head::before{display:none}
+.lineup .sec-label,.details .sec-label{flex-direction:row;align-items:center;justify-content:flex-start;gap:14px}
+.lineup .sec-label::after,.details .sec-label::after{width:32px;height:1px}
+.details .sec-title{text-align:left}/* 12/7 Conceptだけ左からスッと出す（ラベル→見出し→本文の順） */
+.concept .fade{transform:translateX(-28px);transition:opacity 1.1s cubic-bezier(.2,.7,.2,1),transform 1.1s cubic-bezier(.2,.7,.2,1)}
+.concept .fade.is-show{transform:none}
+.concept .concept-catch.fade{transition-delay:.15s}
+.concept .concept-story.fade{transition-delay:.3s}
+@media (prefers-reduced-motion:reduce){.concept .fade{transform:none;transition:opacity .6s}}
+/* 12/7 Concept：名前の由来を英字であしらう（Relax + Axis）＋下の余白をつめる */
+.concept-axis{margin-top:36px;font-family:"Jost",sans-serif;font-weight:300;font-size:26px;letter-spacing:.1em;color:#8A949C;line-height:1}
+.concept-axis span{display:inline-block;margin:0 .5em;font-size:.7em;vertical-align:.15em;color:#B5BDC3}
+.concept .concept-axis.fade{transition-delay:.45s}
+.concept{padding-bottom:8px}
+/* 12/7 本を読む女性：「仕事の日も、休日も。」を写真の右側に縦書きでやわらかく重ねる */
+.band{position:relative}
+.band-copy--v{position:absolute;top:30%;right:26px;padding:0;text-align:right;font-size:16px;font-weight:400;letter-spacing:.16em;line-height:2.1;color:#4A5157;font-feature-settings:normal;text-shadow:0 0 10px rgba(255,255,255,.95),0 0 22px rgba(255,255,255,.8)}
+.band-copy--v.fade{transform:translateY(-12px);transition:opacity 2.2s ease .6s,transform 2.2s ease .6s}
+.band-copy--v.fade.is-show{transform:none}
+/* 12/7 DETAILS 01：写真のふちを白に溶かす＋正方形に小さく／数字はJostにそろえる（あとでフレームのアップに差しかえ予定） */
+.detail-img--photo img{aspect-ratio:1/1;object-position:50% 30%;
+  -webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 18%,#000 78%,transparent 100%),linear-gradient(to left,transparent 0%,#000 30%);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to bottom,transparent 0%,#000 18%,#000 78%,transparent 100%),linear-gradient(to left,transparent 0%,#000 30%);
+  mask-composite:intersect}
+.detail-num{font-family:"Jost",sans-serif;font-style:normal;font-weight:300;font-size:24px}
+.detail-title{font-size:24px}
+.details .detail-text{font-size:15px}
+/* 12/7 DETAILS 01をフレームのアップ（ネジまわり）に。女性アップは最終セクションへ */
+.detail-img--hinge img{aspect-ratio:1/1;object-position:50% 62%}
+/* 12/7 行間にメリハリ：見出しはつめる（1.5〜1.6）／本文はゆったり（2）。前置き→見出しは近く、見出し→本文は離す */
+.details .sec-lead{line-height:1.8;margin-top:16px}
+.details .sec-title{font-size:24px;line-height:1.6;margin-top:8px}
+.detail-title{line-height:1.5;margin-top:12px}
+.detail-text{margin-top:20px}
+.concept .concept-catch{line-height:1.7}
+/* 12/7 CTAの水面は下も白に溶かして、フッターとの境目をなくす／フッターは会社情報入り（ザセールLPと同じ内容） */
+.cta::before{-webkit-mask-image:linear-gradient(transparent,#000 40%,#000 70%,transparent);mask-image:linear-gradient(transparent,#000 40%,#000 70%,transparent)}
+.footer--co{background:#fff;padding:40px 24px 56px}
+.footer--co img{height:28px}
+.footer-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin-top:24px}
+.footer-nav a{font-size:12px;color:var(--ink);text-decoration:none;letter-spacing:.04em}
+.footer-company{margin-top:20px;font-size:11px;line-height:1.9;color:var(--ink-sub);letter-spacing:.02em}
+.footer-company a{color:inherit}
+.footer--co small{margin-top:12px;font-family:inherit;font-size:11px;letter-spacing:.04em}
+</style>
 <!-- 12/4 Adobe Fonts（Webプロジェクト「Relaxis」）：DNP 秀英角ゴシック銀 L=400 / M=500 / B=600 -->
 <script>(function(d){var config={kitId:'ohs7zvf',scriptTimeout:3000,async:true},h=d.documentElement,t=setTimeout(function(){h.className=h.className.replace(/\bwf-loading\b/g,'')+' wf-inactive';},config.scriptTimeout),tk=d.createElement('script'),f=false,s=d.getElementsByTagName('script')[0],a;h.className+=' wf-loading';tk.src='https://use.typekit.net/'+config.kitId+'.js';tk.async=true;tk.onload=tk.onreadystatechange=function(){a=this.readyState;if(f||a&&a!='complete'&&a!='loaded')return;f=true;clearTimeout(t);try{Typekit.load(config)}catch(e){}};s.parentNode.insertBefore(tk,s)})(document);</script>
 <style>
@@ -632,21 +746,19 @@ body{font-feature-settings:"palt"}
 
   <!-- コンセプト（ブランドステートメント） -->
   <section class="sec concept" id="concept">
-    <div class="cfx" aria-hidden="true"><div class="cfx-in"><span class="cfx-bg cfx-bg--1 is-on"></span><span class="cfx-bg cfx-bg--2"></span></div><span class="cfx-fade cfx-fade--t"></span><span class="cfx-fade cfx-fade--b"></span></div>
+    <div class="cfx" aria-hidden="true"><div class="cfx-in"><span class="cfx-bg cfx-bg--1 is-on"></span></div><span class="cfx-fade cfx-fade--t"></span><span class="cfx-fade cfx-fade--b"></span></div>
     <div class="sec-head"><p class="sec-label en fade">Concept</p></div>
-    <h2 class="concept-catch fade"><span class="nb">一日中かけるメガネだから、</span><br><span class="nb">リラックスとリカバリーの</span><span class="nb">ことも考えたい。</span></h2>
-    <p class="concept-note fade"><span class="nb">Relaxis（リラクシス）は</span><br><span class="nb"><span class="key">Relax</span>（リラックス）＋<span class="key">Axis</span>（軸）</span></p>
-    <div class="lead concept-body fade">
-      <p>朝から夜まで、毎日かけているメガネ。<br>その毎日の軸に、<br>リラックスとリカバリーを。</p>
+    <h2 class="concept-catch fade"><span class="nb">一日中かけるメガネだから、</span><br><span class="nb">リラックスとリカバリーのことも考えたい。</span></h2>
+    <div class="concept-story fade">
+      <p>Relaxis（リラクシス）は、<br>「Relax（リラックス）」と「Axis（軸）」を<br>合わせた名前です。</p>
     </div>
-    <div class="cfx-spacer" role="img" aria-label="窓辺で本を読む男性"></div>
+    <p class="concept-axis fade" aria-hidden="true">Relax<span>+</span>Axis</p>
   </section>
 
   <!-- ラインナップ -->
   <section class="sec lineup" id="lineup">
     <div class="sec-head">
       <p class="sec-label en fade">Line up</p>
-      <h2 class="sec-title fade">一日中かけるメガネに、<br>リカバリーサポートを。</h2>
     </div>
     <div class="lu fade">
     <div class="lu-track" tabindex="0" aria-label="ラインナップ（左右にスワイプ）">
@@ -686,8 +798,8 @@ body{font-feature-settings:"palt"}
 
   <!-- ひと息（写真＋言葉） -->
   <div class="band">
-    <img src="images/relaxis_scene-book-glasses_1408_768.png" alt="メガネをかけて本を読む女性">
-    <p class="band-copy fade">仕事の日も、休日も。</p>
+    <img class="fade band-img" src="images/relaxis_scene-book-glasses_1408_768.png" alt="メガネをかけて本を読む女性">
+    <p class="band-copy band-copy--v fade">仕事の日も、<br>休日も。</p>
   </div>
 
   <!-- ディテール（提供価値の4つの柱） -->
@@ -699,7 +811,7 @@ body{font-feature-settings:"palt"}
     </div>
 
     <div class="detail fade">
-      <div class="detail-img detail-img--photo"><img src="images/relaxis_scene-woman-up-re0002_1376_768.png" alt="Re0002をかけてほほえむ女性"></div>
+      <div class="detail-img detail-img--tall detail-img--hinge"><img src="images/relaxis_detail-hinge_1536_2730.png" alt="マットゴールドの智（ちょうつがいまわり）のアップ"></div>
       <p class="detail-num">01</p>
       <h3 class="detail-title">クラシックなデザイン</h3>
       <p class="detail-text">形は、昔から長く愛されてきたクラシックなデザインです。伝統工芸の七宝の風合いを現代の技術で再現した樹脂七宝や、細かな筋目を入れた仕上げ（シャーリング）など、細かな部分まで丁寧に仕上げました。</p>
@@ -715,7 +827,7 @@ body{font-feature-settings:"palt"}
     <div class="detail fade">
       <div class="detail-img detail-img--tall"><img src="images/relaxis_detail-tip_1536_2730.png" alt="ファイテンのロゴが入った耳にかかる部分"></div>
       <p class="detail-num">03</p>
-      <h3 class="detail-title"><span class="nb">かける、</span><span class="nb">リカバリーサポート。</span></h3>
+      <h3 class="detail-title"><span class="nb">かける</span><span class="nb">リカバリーサポート</span></h3>
       <p class="detail-text">メガネが顔に触れるのは、鼻あて（ノーズパッド）と、耳にかかる先端部分の2か所です。この2か所に採用した「ミクロチタンボール」は、世界のトップアスリートからも信頼を集める技術です。身に着けることで、お顔回りのリラックスとリカバリーをサポートします。</p>
       <div class="must">
         <p>・本商品はファイテン社の独自技術を取り入れたコラボレーション商品です。</p>
@@ -728,7 +840,7 @@ body{font-feature-settings:"palt"}
 
   <!-- CTA -->
   <section class="sec cta" id="shop">
-    <figure class="photo-bleed photo-bleed--woman fade"><img src="images/relaxis_scene-woman_1408_768.png" alt="窓辺でほほえむ女性"></figure>
+    <figure class="photo-bleed photo-bleed--woman fade"><img src="images/relaxis_scene-woman-up-re0002_1376_768.png" alt="Re0002をかけてほほえむ女性"></figure>
     <p class="cta-lead fade">いつもの自分のままで。</p>
     <h2 class="cta-title fade">日常の軸に、<br>リカバリーサポート。</h2>
     <p class="cta-text fade">店頭では、アイメガネのスタッフが<br>お顔に合わせて、かけ具合を<br>丁寧に調整いたします。</p>
@@ -738,9 +850,15 @@ body{font-feature-settings:"palt"}
     </div>
   </section>
 
-  <footer class="footer">
-    <img src="images/logo-aimegane.png" alt="アイメガネ">
-    <small>© AIMEGANE</small>
+  <footer class="footer footer--co">
+    <a href="https://www.aimegane.com/"><img src="images/logo-aimegane.png" alt="アイメガネ"></a>
+    <nav class="footer-nav">
+      <a href="https://www.aimegane.com/">アイメガネ公式サイト</a>
+      <a href="https://www.ai-group.net/privacy/">プライバシーポリシー</a>
+      <a href="https://www.aimegane.com/inquiry/">お問い合わせ</a>
+    </nav>
+    <p class="footer-company">アイジャパン株式会社<br>〒331-0812 埼玉県さいたま市北区宮原町1丁目505番地1<br>お客様相談室：<a href="tel:0120210110">0120-21-0110</a>（受付10時〜18時、土日祝休）</p>
+    <small>&copy; 2026 アイジャパン株式会社</small>
   </footer>
 </main>
 
@@ -777,8 +895,8 @@ document.addEventListener('click', function (e) {
   box.querySelectorAll('.sw').forEach(function (x) { x.classList.toggle('is-active', x === b); x.setAttribute('aria-pressed', x === b); });
   box.querySelector('.sw-name .c-frame').textContent = b.dataset.frame;
   box.querySelector('.sw-name .c-tip').textContent = b.dataset.tip;
-  var im = b.closest('.model').querySelector('.model-img img');
-  if (im && b.dataset.img) { im.src = b.dataset.img; im.alt = b.closest('.model').querySelector('.model-name').textContent + ' ' + b.dataset.frame + '／' + b.dataset.tip; }
+  var im = b.closest('.model, .mdl').querySelector('.model-img img');
+  if (im && b.dataset.img) { im.src = b.dataset.img; im.alt = b.closest('.model, .mdl').querySelector('.model-name').textContent + ' ' + b.dataset.frame + '／' + b.dataset.tip; }
 });
 /* 12/4 ラインナップのカルーセル（スワイプ＋左右ボタン＋番号） */
 (function(){
@@ -803,5 +921,37 @@ document.addEventListener('click', function (e) {
   new IntersectionObserver(function(es){ es.forEach(function(e){ var on=e.isIntersecting; b2.classList.toggle('is-on',on); b1.classList.toggle('is-on',!on); sp.parentNode.classList.toggle('is-photo',on); }); },{rootMargin:'0px 0px -45% 0px'}).observe(sp);
 })();
 </script>
-</body>
+<dialog class="mdl" id="mdl" aria-label="品番のくわしい説明"><button type="button" class="mdl-close" aria-label="閉じる"></button><div class="mdl-in"></div></dialog>
+<script>
+/* 12/7 LINE UPのモーダル：カードの中身（写真・品番・色・紹介文）を写して大きく見せる */
+(function(){
+  var d=document.getElementById('mdl'); if(!d||!d.showModal) return;
+  var box=d.querySelector('.mdl-in');
+  document.querySelectorAll('.lu .model').forEach(function(m){
+    var b=document.createElement('button'); b.type='button'; b.className='model-open'; b.setAttribute('aria-label',m.querySelector('.model-name').textContent+'をくわしく見る');
+    m.querySelector('.model-img').appendChild(b);
+  });
+  document.addEventListener('click',function(e){
+    var m=e.target.closest('.lu .model'); if(!m||e.target.closest('.sw')) return;
+    if(!e.target.closest('.model-img,.model-head')) return;
+    var more=m.querySelector('.model-more');
+    box.innerHTML='<div class="model-img">'+m.querySelector('.model-img img').outerHTML+'</div>'+m.querySelector('.model-head').outerHTML+m.querySelector('.model-colors').outerHTML+more.querySelector('.model-catch').outerHTML+more.querySelector('.model-text').outerHTML;
+    box.querySelector('img').removeAttribute('loading');
+    d.showModal();
+  });
+  d.querySelector('.mdl-close').addEventListener('click',function(){d.close();});
+  d.addEventListener('click',function(e){ if(e.target===d) d.close(); });
+})();
+</script><a class="float-shop" href="#shop">お近くの店舗をさがす</a>
+<script>
+/* 12/7 右下の「店舗をさがす」：FVが見えている間と、最後のCTAが見えている間は出さない */
+(function(){
+  var btn=document.querySelector('.float-shop'), fv=document.querySelector('.fv'), cta=document.getElementById('shop');
+  if(!btn||!fv||!cta||!('IntersectionObserver' in window)) return;
+  var fvOn=true, ctaOn=false;
+  function upd(){ btn.classList.toggle('is-show', !fvOn && !ctaOn); }
+  new IntersectionObserver(function(es){ fvOn=es[0].isIntersecting; upd(); }).observe(fv);
+  new IntersectionObserver(function(es){ ctaOn=es[0].isIntersecting; upd(); }).observe(cta);
+})();
+</script></body>
 </html>
