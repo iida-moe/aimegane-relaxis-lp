@@ -1194,6 +1194,8 @@ body{font-feature-settings:normal}
 #concept .cv-big .kw{font-size:inherit !important}
 /* 12/10 LINE UPの見出しと説明文もConceptと同じ（300・#222・字間なし） */
 #lineup .model-catch,#lineup .model-text{font-weight:300 !important;color:#222 !important;letter-spacing:0 !important}
+/* 12/10 スマホ：DetailsとCTAだけ左右48px（パリミキ風に余白を広く・Conceptは改行を決めているので32pxのまま） */
+@media (max-width:767px){.sec.details,.sec.cta:not(#shop){padding-left:48px !important;padding-right:48px !important}}
 </style>
 <!-- 12/9 日本語フォントは Zen Kaku Gothic New（Google Fonts）に変更・Adobe Fonts（秀英角ゴシック銀 kit ohs7zvf）は外した -->
 <style>
