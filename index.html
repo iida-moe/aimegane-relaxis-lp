@@ -1117,6 +1117,10 @@ body{font-feature-settings:normal}
 #lineup .lu-pricebox .lu-price .num{font-size:32px}
 #lineup .lineup-note{margin-top:20px !important}
 #lineup .lineup-note{word-break:auto-phrase}
+/* 12/10 本文はことばの切れ目で改行（Details・注意書き・CTA・店舗の注意） */
+.detail-text,.must p,.model-text,.cta-text,.shop-note,.lineup-note{word-break:auto-phrase}
+/* 12/10 FVの下のタブはなし（上の白帯とメニューがあるので重なる） */
+.fv .tabs{display:none !important}
 </style>
 <!-- 12/9 日本語フォントは Zen Kaku Gothic New（Google Fonts）に変更・Adobe Fonts（秀英角ゴシック銀 kit ohs7zvf）は外した -->
 <style>
