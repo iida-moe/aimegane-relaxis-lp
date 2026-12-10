@@ -1109,6 +1109,14 @@ body{font-feature-settings:normal}
 .side-left-collab{gap:clamp(8px,1vw,14px)}
 .side-left-collab img[alt="アイメガネ"]{top:calc(clamp(16px,calc(4.5vw - 28px),27px) * -0.15)}
 }
+/* 12/10 金額のかたまり（LINE UPの最後） */
+.lu-pricebox{margin:72px 0 0;padding:30px 0 28px;border-top:1px solid #DDE3E7;border-bottom:1px solid #DDE3E7;text-align:center}
+.lu-pricebox .pb-en{font-family:"Montserrat",sans-serif;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#4A7A99}
+.lu-pricebox .pb-sub{margin-top:10px;font-size:13px;letter-spacing:.08em;color:#6B7780}
+#lineup .lu-pricebox .lu-price{justify-content:center;margin-top:10px}
+#lineup .lu-pricebox .lu-price .num{font-size:32px}
+#lineup .lineup-note{margin-top:20px !important}
+#lineup .lineup-note{word-break:auto-phrase}
 </style>
 <!-- 12/9 日本語フォントは Zen Kaku Gothic New（Google Fonts）に変更・Adobe Fonts（秀英角ゴシック銀 kit ohs7zvf）は外した -->
 <style>
@@ -1241,8 +1249,7 @@ body{font-feature-settings:normal}
   <section class="sec lineup" id="lineup">
     <div class="sec-head">
       <p class="sec-label en fade">Line up</p>
-      <p class="sec-lead fade">新発売｜アイメガネ独占販売</p>
-      <p class="lu-price fade">メガネ一式<span class="num">33,550</span><span class="yen">円</span><span class="tax">（税込）</span></p>    </div>
+      <p class="sec-lead fade">新発売｜アイメガネ独占販売</p>    </div>
     <div class="lu fade">
     <div class="lu-track" tabindex="0" aria-label="ラインナップ（左右にスワイプ）">
     <article class="model">
@@ -1276,6 +1283,12 @@ body{font-feature-settings:normal}
     <div class="lu-ctrl"><button type="button" class="lu-btn lu-prev" aria-label="前の品番"></button><p class="lu-count"><span class="lu-now">01</span><span class="lu-bar"><i></i></span><span>04</span></p><button type="button" class="lu-btn lu-next" aria-label="次の品番"></button></div>
     </div>
 
+    <!-- 12/10 金額は4本を見たあとに、金額だけのかたまりで -->
+    <div class="lu-pricebox fade">
+      <p class="pb-en">Price</p>
+      <p class="pb-sub">全4型・各3色 共通</p>
+      <p class="lu-price">メガネ一式<span class="num">33,550</span><span class="yen">円</span><span class="tax">（税込）</span></p>
+    </div>
     <p class="lineup-note">全品番共通：日本製。レンズを囲むリム部分はチタン、耳にかけるテンプルはβチタン。</p>
   </section>
 
