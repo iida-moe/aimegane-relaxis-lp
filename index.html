@@ -1138,6 +1138,8 @@ body{font-feature-settings:normal}
 /* 12/10 CTA：水面をはっきり（B）・Detailsとのあいだを詰める */
 #shop.sec.cta{padding-top:40px !important}
 .cta::before{opacity:1 !important;height:62% !important;-webkit-mask-image:linear-gradient(transparent,#000 35%) !important;mask-image:linear-gradient(transparent,#000 35%) !important}
+/* 12/10 最後のCTAの水面：下もふわっと白に戻して、SHOPへの切りかわりをなめらかに */
+.cta::before{-webkit-mask-image:linear-gradient(transparent 0,#000 35%,#000 70%,transparent 100%) !important;mask-image:linear-gradient(transparent 0,#000 35%,#000 70%,transparent 100%) !important}
 </style>
 <!-- 12/9 日本語フォントは Zen Kaku Gothic New（Google Fonts）に変更・Adobe Fonts（秀英角ゴシック銀 kit ohs7zvf）は外した -->
 <style>
@@ -1243,12 +1245,12 @@ body{font-feature-settings:normal}
     <!-- 12/9 AIのイメージ（中央ぞろえ・文字の大きさのメリハリ）で組み直し -->
     <div class="cv">
       <span class="cv-bb cv-bb--1 fade" aria-hidden="true"></span><span class="cv-bb cv-bb--2 fade" aria-hidden="true"></span><span class="cv-bb cv-bb--3 fade" aria-hidden="true"></span>
-      <h2 class="cv-catch fade"><span class="cv-pre">一日中かけるメガネだから</span><span class="cv-big"><span class="kw">リラックス</span>と<span class="kw">リカバリー</span>の<br>ことも考えたい</span></h2>
+      <h2 class="cv-catch fade"><span class="cv-pre">一日中かけるメガネだから、</span><span class="cv-big"><span class="kw">リラックス</span>と<span class="kw">リカバリー</span>の<br>ことも考えたい。</span></h2>
       <p class="cv-body fade">メガネが顔に触れるのは、<br>鼻あてと、耳にかかる先端部分の2か所。<br>そこに、世界のトップアスリートからも<br>信頼を集める<span class="em">ファイテン社の独自技術</span><br><span class="em">「ミクロチタンボール」</span>を採用しました。</p>
       <p class="cv-body cv-body--2 fade">身に着けることで、お顔回りの<br>リラックスとリカバリーをサポートします。</p>
     </div>
     <!-- 泡なし版（12/9 昼）
-    <h2 class="concept-catch fade"><span class="cc-pre">一日中かけるメガネだから</span><span class="cc-big cc-big--old">リラックスと<br>リカバリーの<br>ことも考えたい</span></h2>
+    <h2 class="concept-catch fade"><span class="cc-pre">一日中かけるメガネだから</span><span class="cc-big cc-big--old">リラックスと<br>リカバリーの<br>ことも考えたい。</span></h2>
     <p class="concept-axis fade" aria-hidden="true">Relax<span>+</span>Axis</p>
     <div class="concept-story fade">
       <p>Relaxis<span class="yomi">（リラクシス）</span>は、<br>「Relax<span class="yomi">（リラックス）</span>」と「Axis<span class="yomi">（軸）</span>」を<br>合わせた名前です。</p>
@@ -1317,7 +1319,7 @@ body{font-feature-settings:normal}
   <!-- ひと息（写真＋言葉） -->
   <div class="band">
     <img class="fade band-img" src="images/relaxis_scene-book-glasses_1408_768.webp" alt="メガネをかけて本を読む女性">
-    <p class="band-copy band-copy--v fade"><span class="bc-1">仕事の日も</span><span class="bc-2">休日も</span></p>
+    <p class="band-copy band-copy--v fade"><span class="bc-1">仕事の日も、</span><span class="bc-2">休日も。</span></p>
   </div>
 
   <!-- ディテール（提供価値の4つの柱） -->
@@ -1325,7 +1327,7 @@ body{font-feature-settings:normal}
     <div class="sec-head">
       <p class="sec-label en fade">Details</p>
       <p class="sec-lead fade">見た目は、いつもの上品なクラシック。</p>
-      <h2 class="sec-title fade">その内側に<br>リカバリーサポートを</h2>
+      <h2 class="sec-title fade">その内側に、<br>リカバリーサポートを。</h2>
     </div>
 
     <div class="detail fade">
@@ -1363,8 +1365,8 @@ body{font-feature-settings:normal}
       <figure class="duo-a fade"><img src="images/relaxis_scene-man-glasses-v2_1376_768.webp" alt="メガネをかけた男性の横顔"></figure> -->
       <figure class="duo-b fade"><img src="images/relaxis_scene-woman-up-re0002_900_502.webp" alt="Re0002をかけてほほえむ女性"></figure>
     </div>
-    <p class="cta-lead fade">いつもの自分のままで</p>
-    <h2 class="cta-title fade">日常の軸に<br>リカバリーサポート</h2>
+    <p class="cta-lead fade">いつもの自分のままで。</p>
+    <h2 class="cta-title fade">日常の軸に、<br>リカバリーサポート。</h2>
     <p class="cta-text fade">店頭では、アイメガネのスタッフが<br>お顔に合わせて、かけ具合を<br>丁寧に調整いたします。</p>
     <div class="cta-btns fade">
       <a class="btn btn--main" href="#shop-search" data-cta-location="final_cta">お近くの店舗をさがす</a>
