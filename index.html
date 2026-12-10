@@ -1140,6 +1140,8 @@ body{font-feature-settings:normal}
 .cta::before{opacity:1 !important;height:62% !important;-webkit-mask-image:linear-gradient(transparent,#000 35%) !important;mask-image:linear-gradient(transparent,#000 35%) !important}
 /* 12/10 最後のCTAの水面：下もふわっと白に戻して、SHOPへの切りかわりをなめらかに */
 .cta::before{-webkit-mask-image:linear-gradient(transparent 0,#000 35%,#000 70%,transparent 100%) !important;mask-image:linear-gradient(transparent 0,#000 35%,#000 70%,transparent 100%) !important}
+/* 12/10 スマホ：FV右下の目印を消す（スクロールで切りかわるため）／ConceptとLINE UPのあいだを詰める */
+@media (max-width:767px){.fv-num{visibility:hidden;height:0;padding:0 !important;overflow:hidden}#lineup.sec.lineup{padding-top:72px !important}}
 </style>
 <!-- 12/9 日本語フォントは Zen Kaku Gothic New（Google Fonts）に変更・Adobe Fonts（秀英角ゴシック銀 kit ohs7zvf）は外した -->
 <style>
@@ -1350,7 +1352,6 @@ body{font-feature-settings:normal}
       <h3 class="detail-title"><span class="nb">かける</span><span class="nb">リカバリーサポート</span></h3>
       <p class="detail-text">鼻あてと耳にかかる部分に、ファイテン社の独自技術「ミクロチタンボール」を採用。身に着けることで、お顔回りのリラックスとリカバリーをサポートします。</p>
       <div class="must">
-        <p>・本商品はファイテン社の独自技術を取り入れたコラボレーション商品です。</p>
         <p>・この商品のノーズパッドおよびモダン部分にファイテン社の水溶化メタル技術を採用しており、この技術を用いた商品を身に着けることでカラダのリラックスとリカバリーをサポートします。</p>
         <p>※上記文章はファイテン社の技術に対するもので、商品全体に対するものではありません。</p>
       </div>
