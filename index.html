@@ -6,6 +6,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Relaxis eyewear | アイメガネ</title>
 <meta name="description" content="日本製のチタンフレームに、ファイテン社の独自技術を採用。毎日かけながら、リラックスとリカバリーをサポートする、アイメガネオリジナルのメガネフレームです。">
+<!-- 12/10 LINE・SNSで共有したときのサムネイル（og:url は公開時に make_wp.py で入れる・画像は公開時にテーマの絶対URLになる） -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="アイメガネ">
+<meta property="og:title" content="Relaxis eyewear | アイメガネ">
+<meta property="og:description" content="日本製のチタンフレームに、ファイテン社の独自技術を採用。毎日かけながら、リラックスとリカバリーをサポートする、アイメガネオリジナルのメガネフレームです。">
+<meta property="og:image" content="images/relaxis_ogp_1200_630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400&family=Montserrat:wght@300;400;500&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
@@ -28,7 +37,7 @@ html{scroll-behavior:smooth}
 body{
   background:var(--bg-right);
   color:var(--ink);
-  font-family:"dnp-shuei-gothic-gin-std","Noto Sans JP",sans-serif;
+  font-family:"Noto Sans JP",sans-serif;
   font-weight:400;
   font-size:16px;
   line-height:1.9;
@@ -70,14 +79,14 @@ a{color:inherit;text-decoration:none}
 }
 .menu a:hover{color:var(--sage);padding-left:10px}
 .menu .m-en{font-family:"Montserrat",sans-serif;font-size:18px;letter-spacing:.14em}
-.menu .m-ja{font-family:"dnp-shuei-gothic-gin-std","Noto Sans JP",sans-serif;font-size:11px;color:var(--ink-sub);letter-spacing:.1em}
+.menu .m-ja{font-family:"Noto Sans JP",sans-serif;font-size:11px;color:var(--ink-sub);letter-spacing:.1em}
 .side-right-sub{margin-top:44px;text-align:center}
 .side-right-logo img{height:36px;width:auto;margin:0 auto}
 .side-right-btn{
   display:flex;align-items:center;justify-content:center;
   height:48px;margin-top:20px;border-radius:999px;
   background:var(--sage);color:#fff;
-  font-family:"dnp-shuei-gothic-gin-std","Noto Sans JP",sans-serif;font-size:14px;letter-spacing:.12em;
+  font-family:"Noto Sans JP",sans-serif;font-size:14px;letter-spacing:.12em;
   transition:opacity .4s ease;
 }
 .side-right-btn:hover{opacity:.85}
@@ -115,13 +124,13 @@ a{color:inherit;text-decoration:none}
 .fv-copy{padding:24px 24px 32px;text-align:center}
 .fv-brand{font-family:"Montserrat",sans-serif;font-weight:400;font-size:44px;letter-spacing:.1em;line-height:1.1}
 .fv-brand small{display:block;margin-top:8px;font-size:11px;letter-spacing:.5em;color:var(--ink-sub)}
-.fv-catch{margin-top:22px;font-family:"dnp-shuei-gothic-gin-std","Noto Sans JP",sans-serif;font-weight:400;font-size:18px;letter-spacing:.16em;line-height:2.1}
+.fv-catch{margin-top:22px;font-family:"Noto Sans JP",sans-serif;font-weight:400;font-size:18px;letter-spacing:.16em;line-height:2.1}
 
 /* ---------- 共通 ---------- */
 .sec{padding:80px 24px}
 .sec-head{text-align:center}
 .sec-label{font-size:15px;color:var(--sage);font-style:italic}
-.sec-title{margin-top:8px;font-family:"dnp-shuei-gothic-gin-std","Noto Sans JP",sans-serif;font-weight:400;font-size:20px;letter-spacing:.12em;line-height:1.9}
+.sec-title{margin-top:8px;font-family:"Noto Sans JP",sans-serif;font-weight:400;font-size:20px;letter-spacing:.12em;line-height:1.9}
 .lead{margin-top:28px;color:var(--ink-sub);font-size:14px;line-height:2.2}
 .lead p+p{margin-top:1.3em}
 
@@ -131,7 +140,7 @@ a{color:inherit;text-decoration:none}
 .lineup .must,.scene .must{background:#fff}
 
 /* ---------- コンセプト ---------- */
-.concept-catch{margin-top:8px;font-family:"dnp-shuei-gothic-gin-std","Noto Sans JP",sans-serif;font-weight:400;font-size:19px;letter-spacing:.1em;line-height:2;text-align:center}
+.concept-catch{margin-top:8px;font-family:"Noto Sans JP",sans-serif;font-weight:400;font-size:19px;letter-spacing:.1em;line-height:2;text-align:center}
 .concept-name{margin-top:36px;text-align:center;font-size:13px;color:var(--ink-sub);line-height:2}
 .concept-name .en{font-size:20px;color:var(--ink);letter-spacing:.1em}
 .concept-img{margin-top:36px;background:#fff;border-radius:var(--radius);padding:16px}
@@ -145,12 +154,12 @@ a{color:inherit;text-decoration:none}
 .model-head{margin-top:18px;display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:10px}
 .model-name{font-family:"Montserrat",sans-serif;font-size:24px;letter-spacing:.06em;line-height:1.2}
 .model-spec{font-size:12px;color:var(--ink-sub)}
-.model-catch{margin-top:14px;font-family:"dnp-shuei-gothic-gin-std","Noto Sans JP",sans-serif;font-weight:400;font-size:16px;letter-spacing:.08em;line-height:1.8}
+.model-catch{margin-top:14px;font-family:"Noto Sans JP",sans-serif;font-weight:400;font-size:16px;letter-spacing:.08em;line-height:1.8}
 .model-text{margin-top:10px;font-size:13px;color:var(--ink-sub);line-height:2.1}
 .model-more{margin-top:8px}
 .model-more summary{
   list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;
-  font-family:"dnp-shuei-gothic-gin-std","Noto Sans JP",sans-serif;font-size:12px;color:var(--sage);letter-spacing:.08em;
+  font-family:"Noto Sans JP",sans-serif;font-size:12px;color:var(--sage);letter-spacing:.08em;
 }
 .model-more summary::-webkit-details-marker{display:none}
 .model-more summary::after{content:"＋";font-size:12px;transition:transform .3s ease}
@@ -170,7 +179,7 @@ a{color:inherit;text-decoration:none}
 .detail-img{grid-row:1 / 3;background:#fff;border:1px solid var(--line);border-radius:12px;display:flex;align-items:center;justify-content:center;aspect-ratio:1/1;padding:8px}
 .detail-img img{width:100%;height:100%;object-fit:contain}
 .detail-num{font-family:"Montserrat",sans-serif;font-style:italic;font-size:28px;color:var(--sage-soft);letter-spacing:.04em;line-height:1}
-.detail-title{margin-top:6px;align-self:start;font-family:"dnp-shuei-gothic-gin-std","Noto Sans JP",sans-serif;font-weight:400;font-size:18px;letter-spacing:.1em;line-height:1.6}
+.detail-title{margin-top:6px;align-self:start;font-family:"Noto Sans JP",sans-serif;font-weight:400;font-size:18px;letter-spacing:.1em;line-height:1.6}
 .detail-text{grid-column:1 / -1;margin-top:18px;color:var(--ink-sub);font-size:14px;line-height:2.1}
 .detail .must{grid-column:1 / -1}
 
@@ -185,17 +194,17 @@ a{color:inherit;text-decoration:none}
 .scene-row figure{aspect-ratio:1/1}
 .scene-row .s-man img{object-position:62% center}
 .scene-row .s-woman img{object-position:38% center}
-.scene-caption{margin-top:28px;text-align:center;font-family:"dnp-shuei-gothic-gin-std","Noto Sans JP",sans-serif;font-weight:400;font-size:16px;letter-spacing:.18em;line-height:2}
+.scene-caption{margin-top:28px;text-align:center;font-family:"Noto Sans JP",sans-serif;font-weight:400;font-size:16px;letter-spacing:.18em;line-height:2}
 
 /* ---------- CTA ---------- */
 .cta{text-align:center}
-.cta-title{font-family:"dnp-shuei-gothic-gin-std","Noto Sans JP",sans-serif;font-weight:400;font-size:20px;letter-spacing:.14em;line-height:1.9}
+.cta-title{font-family:"Noto Sans JP",sans-serif;font-weight:400;font-size:20px;letter-spacing:.14em;line-height:1.9}
 .cta-text{margin-top:18px;color:var(--ink-sub);font-size:14px;line-height:2}
 .cta-btns{margin-top:32px;display:grid;gap:12px}
 .btn{
   display:flex;align-items:center;justify-content:center;
   height:56px;border-radius:999px;
-  font-family:"dnp-shuei-gothic-gin-std","Noto Sans JP",sans-serif;font-size:15px;letter-spacing:.14em;
+  font-family:"Noto Sans JP",sans-serif;font-size:15px;letter-spacing:.14em;
   transition:opacity .4s ease;
 }
 .btn:hover{opacity:.85}
@@ -236,7 +245,7 @@ h2,h3{text-wrap:balance}
 .model-colors .c-frame{color:var(--ink);letter-spacing:.04em}
 .model-colors .c-tip{grid-column:2;font-size:11.5px;color:var(--ink-sub);letter-spacing:.04em}
 /* パターン1の古い指定を打ち消す */
-.model-colors .c-frame,.model-colors .c-tip{font-family:"dnp-shuei-gothic-gin-std","Noto Sans JP",sans-serif}
+.model-colors .c-frame,.model-colors .c-tip{font-family:"Noto Sans JP",sans-serif}
 .model-colors .c-frame{font-size:13px}
 .model-colors .c-tip::before{content:"";display:inline-block;width:10px;height:1px;background:currentColor;vertical-align:middle;margin-right:6px}
 /* 11/24 カラーは丸いボタン（左上＝フレーム／右下＝耳にかかる部分）・押すと下に色名 */
@@ -250,8 +259,8 @@ h2,h3{text-wrap:balance}
 .sw--shippo::after{content:"";position:absolute;left:7px;top:7px;width:9px;height:9px;border-radius:50%;background:#1E1E1E}
 .sw-no{position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);font-family:"Montserrat",sans-serif;font-variant-numeric:lining-nums;font-size:12px;color:var(--ink-sub);line-height:1}
 .sw-name{margin-top:30px;min-height:3.4em;font-size:13px;line-height:1.7}
-.sw-name .c-frame{display:block;color:var(--ink);font-family:"dnp-shuei-gothic-gin-std","Noto Sans JP",sans-serif;letter-spacing:.04em}
-.sw-name .c-tip{display:block;font-size:11.5px;color:var(--ink-sub);font-family:"dnp-shuei-gothic-gin-std","Noto Sans JP",sans-serif;letter-spacing:.04em}
+.sw-name .c-frame{display:block;color:var(--ink);font-family:"Noto Sans JP",sans-serif;letter-spacing:.04em}
+.sw-name .c-tip{display:block;font-size:11.5px;color:var(--ink-sub);font-family:"Noto Sans JP",sans-serif;letter-spacing:.04em}
 .sw-name .c-tip::before{content:"";display:inline-block;width:10px;height:1px;background:currentColor;vertical-align:middle;margin-right:6px}
 /* 11/24 眼鏡市場そっくり版の見た目に戻す（文章・カラーボタン・たたみは今のまま） */
 .menu a{display:flex;align-items:center;justify-content:space-between;height:36px;padding:0 14px;margin-bottom:8px;
@@ -330,14 +339,10 @@ h2,h3{text-wrap:balance}
 .photo-bleed--man{margin:24px -24px 0}
 .photo-bleed--man img{
   -webkit-mask-image:linear-gradient(to right,transparent 0%,#000 45%),linear-gradient(to bottom,rgba(0,0,0,.6) 0%,#000 8%,#000 78%,transparent 100%);
-  -webkit-mask-composite:source-in;
-  mask-image:linear-gradient(to right,transparent 0%,#000 45%),linear-gradient(to bottom,rgba(0,0,0,.6) 0%,#000 8%,#000 78%,transparent 100%);
-  mask-composite:intersect}/* 11/25 写真をなじませる：女性アップ（CTA）と本を読む女性も、ふちを白に溶かす */
+  mask-image:linear-gradient(to right,transparent 0%,#000 45%),linear-gradient(to bottom,rgba(0,0,0,.6) 0%,#000 8%,#000 78%,transparent 100%);}/* 11/25 写真をなじませる：女性アップ（CTA）と本を読む女性も、ふちを白に溶かす */
 .photo-bleed--woman img,.band img{
   -webkit-mask-image:linear-gradient(to left,transparent 0%,#000 40%),linear-gradient(to bottom,rgba(0,0,0,.6) 0%,#000 8%,#000 78%,transparent 100%);
-  -webkit-mask-composite:source-in;
-  mask-image:linear-gradient(to left,transparent 0%,#000 40%),linear-gradient(to bottom,rgba(0,0,0,.6) 0%,#000 8%,#000 78%,transparent 100%);
-  mask-composite:intersect}/* 11/25 背景：グラデ＋大きなうすい英字（文字重ね） */
+  mask-image:linear-gradient(to left,transparent 0%,#000 40%),linear-gradient(to bottom,rgba(0,0,0,.6) 0%,#000 8%,#000 78%,transparent 100%);}/* 11/25 背景：グラデ＋大きなうすい英字（文字重ね） */
 .sec{position:relative}
 .sec > *{position:relative;z-index:1}
 .sec::after{position:absolute;left:0;right:0;top:72px;z-index:0;text-align:center;white-space:nowrap;pointer-events:none;
@@ -481,7 +486,7 @@ h2,h3{text-wrap:balance}
 /* 12/4 1枚目は水面の光の白い背景（12/7 本番画像に差しかえ） */
 .cfx-bg--1{inset:0;background-image:url("images/relaxis_bg-water_768_1376.jpg");background-position:center}
 .cfx-bg--1::after{content:"";position:absolute;inset:0;background:rgba(255,255,255,.15)}
-.cfx-bg--2{inset:0;background-image:url("images/relaxis_fv-man-reading_1376_768.png");background-position:64% center}
+.cfx-bg--2{inset:0;background-image:url("images/relaxis_fv-man-reading_1376_768.webp");background-position:64% center}
 /* .mainのoverflow:hiddenだと背景が固定（sticky）されないので clip に */
 .main{overflow:clip}
 /* 12/4 FV写真の下も白へじわっとつなぐ（写真のはしでブツっと切れないように） */
@@ -601,6 +606,9 @@ body{font-feature-settings:normal}
 @media (max-width:768px){
   .float-shop{display:block;position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:50;padding:13px 20px;background:#2F3337;color:#fff;font-size:13px;letter-spacing:.08em;text-decoration:none;border-radius:2px;box-shadow:0 6px 20px rgba(47,51,55,.18);opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .4s ease,transform .4s ease}
   .float-shop.is-show{opacity:1;transform:none;pointer-events:auto}
+  /* 12/9 右下の黒い四角→画面下いっぱいの白い半透明の帯＋まん中に細めの黒ボタン（写真にかぶって見えないように） */
+  .float-shop{left:0;right:0;bottom:0;padding:10px 24px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.9);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);box-shadow:0 -1px 0 rgba(0,0,0,.06);border-radius:0;color:inherit}
+  .float-shop a{display:block;max-width:260px;margin:0 auto;padding:11px 0;background:#2F3337;color:#fff;text-align:center;font-size:13px;letter-spacing:.12em;text-decoration:none;border-radius:2px}
 }/* 12/7 本を読む女性：上のふちをバツっと切らずに白から溶かす＋スクロールでふわっと浮かび上がる */
 .band img{
   -webkit-mask-image:linear-gradient(to left,transparent 0%,#000 40%),linear-gradient(to bottom,transparent 0%,#000 26%,#000 78%,transparent 100%);
@@ -630,9 +638,7 @@ body{font-feature-settings:normal}
 /* 12/7 DETAILS 01：写真のふちを白に溶かす＋正方形に小さく／数字はJostにそろえる（あとでフレームのアップに差しかえ予定） */
 .detail-img--photo img{aspect-ratio:1/1;object-position:50% 30%;
   -webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 18%,#000 78%,transparent 100%),linear-gradient(to left,transparent 0%,#000 30%);
-  -webkit-mask-composite:source-in;
-  mask-image:linear-gradient(to bottom,transparent 0%,#000 18%,#000 78%,transparent 100%),linear-gradient(to left,transparent 0%,#000 30%);
-  mask-composite:intersect}
+  mask-image:linear-gradient(to bottom,transparent 0%,#000 18%,#000 78%,transparent 100%),linear-gradient(to left,transparent 0%,#000 30%);}
 .detail-num{font-family:"Jost",sans-serif;font-style:normal;font-weight:300;font-size:24px}
 .detail-title{font-size:24px}
 .details .detail-text{font-size:15px}
@@ -675,9 +681,430 @@ body{font-feature-settings:normal}
 .duo-b{width:58%;margin:-18% 0 0 auto !important;position:relative}
 .duo-b img{object-position:38% center;outline:8px solid #fff}
 .duo-b.fade{transition-delay:.3s}
+/* 12/9 男性アップをやめて女性1枚に：横長4:3・角丸（四角がかたく見えるため） */
+.duo{margin:0 0 64px}
+.duo .duo-b{width:100%;margin:0 !important}
+.duo .duo-b img{aspect-ratio:4/3;border-radius:16px;outline:none;object-position:40% center}
+.duo .duo-b.fade{transition-delay:0s}
+/* 12/9 写真だけ浮いて見える→画面いっぱいの幅・角丸なし・上は白、下は水面へとかす（写真と最後の文を1つの場面に） */
+.duo{margin:0 -24px 0}
+.duo .duo-b img{aspect-ratio:4/3.4;border-radius:0;
+  -webkit-mask-image:linear-gradient(transparent 0,#000 6%,#000 62%,transparent 100%);mask-image:linear-gradient(transparent 0,#000 6%,#000 62%,transparent 100%)}
+.duo + *{margin-top:-28px}
+.cta::before{height:72%}
+/* 12/9 店舗セクション（白・チャコール・細い線でLPにそろえる） */
+.sec.shop{background:#fff;padding-top:24px;padding-bottom:96px}
+.shop-note{margin-top:20px;font-size:12px;line-height:1.8;color:var(--ink-sub);text-align:center}
+.shop-search{margin-top:32px}
+.shop-geo{display:flex;align-items:center;justify-content:center;width:100%;height:52px;border:1px solid var(--ink);background:#fff;color:var(--ink);font:inherit;font-size:14px;letter-spacing:.12em;cursor:pointer;transition:background .3s ease,color .3s ease}
+.shop-geo:hover{background:var(--ink);color:#fff}
+.shop-geo:disabled{opacity:.5;cursor:default}
+.shop-or{display:flex;align-items:center;gap:12px;margin:20px 0 14px;font-size:12px;color:var(--ink-sub);letter-spacing:.08em}
+.shop-or::before,.shop-or::after{content:"";flex:1;height:1px;background:var(--line)}
+.shop-zip{display:flex;align-items:center;gap:6px}
+.shop-zip-mark,.shop-zip-sep{font-size:15px;color:var(--ink-sub)}
+.shop-zip-in{width:64px;height:48px;padding:0 8px;border:1px solid var(--line);border-radius:0;font:inherit;font-size:16px;text-align:center;color:var(--ink);background:#fff;font-variant-numeric:lining-nums}
+.shop-zip-in--lg{width:84px}
+.shop-zip-in:focus{outline:none;border-color:var(--ink)}
+.shop-zip-btn{flex:1;height:48px;border:none;border-radius:0;background:var(--ink);color:#fff;font:inherit;font-size:14px;letter-spacing:.12em;cursor:pointer}
+.shop-zip-btn:hover{opacity:.85}
+.shop-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:36px}
+.shop-tab{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 12px;border:1px solid var(--line);background:#fff;color:var(--ink);font:inherit;font-size:13px;letter-spacing:.04em;cursor:pointer;transition:border-color .3s ease}
+.shop-tab:hover{border-color:var(--ink)}
+.shop-tab.is-on{background:var(--ink);border-color:var(--ink);color:#fff}
+.shop-tab-n{font-size:11px;opacity:.6;font-variant-numeric:lining-nums}
+.shop-count{margin-top:28px;font-size:14px;line-height:1.8;color:var(--ink)}
+.shop-count-zip{font-variant-numeric:lining-nums}
+.shop-count-note{display:block;margin-top:4px;font-size:11px;color:var(--ink-sub)}
+.shop-results{margin-top:24px}
+.shop-list{display:grid;gap:12px}
+.shop-card{padding:20px 18px;border:1px solid var(--line);background:#fff}
+.shop-card-name{font-size:16px;line-height:1.6;letter-spacing:.04em}
+.shop-card-addr{margin-top:6px;font-size:13px;line-height:1.7;color:var(--ink-sub);font-variant-numeric:lining-nums}
+.shop-card-addr .nw{white-space:nowrap}
+.shop-map{display:inline-block;margin-top:8px;font-size:12px;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.shop-card-dist{margin-top:8px;font-size:13px;color:var(--ink);font-variant-numeric:lining-nums}
+.shop-btns{display:flex;gap:8px;margin-top:16px}
+.sp-bar{display:none}
+/* 12/9 PCも正式ロゴ（eyewear付き）に：FVタイトルの文字ロゴは隠して画像に・左上のロゴも画像 */
+.fv-logo-sp{display:block;margin:0 auto}
+.fv-logo-sp img{width:190px;height:auto;display:block;margin:0 auto}
+.fv-title .fv-brand{display:none}
+.side-left-logo img{width:190px;height:auto;display:block}
+@media (max-width:768px){
+  .sp-bar{display:flex;align-items:center;justify-content:center;gap:12px;position:fixed;top:0;left:0;right:0;z-index:60;height:48px;background:rgba(255,255,255,.96);box-shadow:0 1px 0 rgba(0,0,0,.06)}
+  .sp-bar a{display:block;line-height:0}
+  .sp-bar img{height:20px;width:auto;display:block}
+  .sp-bar .x{font-family:"Montserrat",sans-serif;font-weight:300;font-size:13px;color:#888;line-height:1}
+  /* 12/9 ロゴのバランス：アイメガネを主役に少し大きく・phitenは文字が太く横長なので小さめ／アイメガネは文字がaiマークより下にあるので2px上げて、文字の中心をそろえる */
+  .sp-bar{height:52px;gap:14px}
+  .sp-bar a img{height:19px;transform:translateY(-2px)}
+  .sp-bar > img[alt="phiten"]{height:16px;transform:translateY(1px)}/* 12/9 2回目：アイメガネが勝ちすぎ→2つの横幅をそろえる（約94px） */
+  .sp-bar .x{font-size:12px;color:#9A9A9A}
+  .main{padding-top:52px}
+  section[id]{scroll-margin-top:52px}
+  .main{padding-top:48px}
+  .fv-copy{display:none}
+  .fv-slides{height:max(calc(100vw * 540 / 375 - 48px), calc(100svh - 124px)) !important}
+  section[id]{scroll-margin-top:48px}
+  /* 12/9 スマホFV：キャッチは外して、正式ロゴ（eyewear 2段）を下に。白ぼかしを早めてロゴの下地は白に */
+  .fv-title .fv-brand,.fv-title .fv-catch{display:none}
+  .fv-logo-sp{display:block;margin:0 auto}
+  .fv-logo-sp img{width:150px;height:auto;display:block;margin:0 auto}
+  .fv-title{bottom:22px}
+  .fv-slides::after{height:36%;background:linear-gradient(rgba(255,255,255,0),rgba(255,255,255,.75) 35%,#fff 62%)}
+}
+.shop-card-tel{margin:6px 0 10px;font-size:14px;color:var(--ink);letter-spacing:.04em}
+.shop-btn-web,.shop-btn-tel{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:52px;padding:6px 0;font-size:14px;letter-spacing:.08em;line-height:1.4;transition:opacity .3s ease}
+.shop-btn-web{background:var(--ink);color:#fff}
+.shop-btn-tel{border:1px solid var(--ink);color:var(--ink);background:#fff}
+.shop-btn-web:hover,.shop-btn-tel:hover{opacity:.75}
+.shop-btn-tel-num{font-size:12px;letter-spacing:.02em;font-variant-numeric:lining-nums}
+.shop-card--near{padding:0;border-color:var(--ink)}
+.shop-card--near .shop-card-photo{aspect-ratio:16/10;overflow:hidden;background:var(--bg-right)}
+.shop-card--near .shop-card-photo img{width:100%;height:100%;object-fit:cover}
+.shop-card--near .shop-card-body{padding:20px 18px}
+.shop-card-badge{font-size:12px;color:var(--ink-sub);letter-spacing:.1em;margin-bottom:6px}
+.shop-more{display:block;margin:24px auto 0;padding:8px 16px;border:none;background:none;font:inherit;font-size:14px;color:var(--ink);letter-spacing:.1em;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.shop-more-list{display:none;margin-top:12px}
+.shop-more-list.is-open{display:grid}
+.shop-empty{padding:24px 0;font-size:14px;color:var(--ink-sub);text-align:center}
+/* 12/9 フォント比較で決定：C Zen角ゴシック・見出しの太さは今のまま・本文は薄めのまま・見出しと本文は全部左ぞろえ */
+:is(.concept-catch,.concept-story,.sec-title,.sec-lead,.detail-title,.detail-text,.cta-text,.cta-title,.lineup-note){text-align:left !important}
+/* 12/9 Conceptの名前の文：（）の読みがなは小さく薄く、英字を目立たせる */
+.concept-story .yomi{font-size:.8em;color:var(--ink-sub);letter-spacing:.02em}
+/* 12/9 Conceptを2つのかたまりに：①前置き（小）＋大きい見出し ②Relax + Axis＋すぐ下に名前の文 */
+#concept .concept-catch .cc-pre{display:block;font-size:16px;font-weight:400;line-height:1.8;letter-spacing:.06em;color:var(--ink-sub);margin-bottom:10px}
+#concept .concept-catch .cc-big{display:block;font-size:32px;font-weight:500;line-height:1.5;letter-spacing:0;white-space:nowrap;color:var(--ink)}
+#concept .concept-axis{margin-top:44px;font-size:30px;color:#7C8B96}
+#concept .concept-story{margin-top:14px;font-size:15px;line-height:1.9;color:var(--ink-sub)}
+/* 12/9 Concept：Iさんのスケッチ「思い→その思いから名づけた」の流れ。言葉はクリアなシャボン玉の円で */
+#concept .bbs{display:flex;align-items:center;margin:18px 0 14px;position:relative;width:fit-content}
+#concept .bb{position:relative;display:flex;align-items:center;justify-content:center;width:150px;height:150px;border-radius:50%;
+  background:radial-gradient(circle at 32% 26%,rgba(255,255,255,.95) 0 5%,rgba(255,255,255,0) 16%),radial-gradient(circle at 50% 50%,rgba(225,238,247,.18) 52%,rgba(160,198,225,.42) 100%);
+  border:1px solid rgba(140,182,210,.55);box-shadow:inset 0 0 20px rgba(255,255,255,.85),inset -8px -10px 22px rgba(185,165,230,.16),0 8px 22px rgba(110,150,180,.10)}
+#concept .bb+.bb-and+.bb{margin-left:-34px}
+#concept .bb-t{position:relative;z-index:1;font-size:19px;font-weight:500;letter-spacing:.02em;color:var(--ink);line-height:1.3;text-align:center}
+#concept .bbs > .bb:first-child .bb-t{transform:translateX(-8px)}
+#concept .bbs > .bb:last-child .bb-t{transform:translateX(8px)}
+#concept .bb-and{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;font-size:15px;font-weight:400;color:var(--ink-sub)}
+#concept .cc-big:not(.cc-big--old){font-size:28px !important}
+#concept .bb-en{display:block;font-family:"Jost",sans-serif;font-weight:300;font-size:26px;letter-spacing:.04em;line-height:1.1}
+#concept .bb-ja{display:block;margin-top:4px;font-size:12px;font-weight:400;color:var(--ink-sub);letter-spacing:.04em}
+#concept .bbs--name .bb-and{font-family:"Jost",sans-serif;font-weight:300;font-size:20px;color:#7C8B96}
+#concept .cn{margin-top:52px}
+#concept .cn-txt{font-size:17px;line-height:1.8;letter-spacing:.04em;color:var(--ink)}
+#concept .cn-logo{display:flex;align-items:flex-end;gap:6px;margin:14px 0 10px}
+#concept .cn-logo img{width:150px;height:auto;display:block}
+#concept .cn-yomi{font-size:13px;color:var(--ink-sub);letter-spacing:.04em;padding-bottom:2px}
+#concept .cn.fade{transition-delay:.3s}
+/* 12/9 円は中央・もっとシャボン玉っぽく（虹色のふち＋光）・下の円は色ちがい（ラベンダー寄り）／「も考えたい」は小さく細く／名づけの行間を広げる */
+#concept .bbs{margin:22px auto 18px}
+#concept .bb{border:0;
+  background:radial-gradient(ellipse 34% 20% at 32% 22%,rgba(255,255,255,.95),rgba(255,255,255,0) 72%),
+    radial-gradient(circle at 74% 78%,rgba(255,255,255,.85) 0 2.5%,rgba(255,255,255,0) 7%),
+    radial-gradient(circle at 50% 50%,rgba(255,255,255,.05) 0 55%,rgba(175,215,240,.28) 78%,rgba(150,195,230,.5) 100%);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.7),inset 0 0 14px rgba(255,255,255,.9),0 10px 26px rgba(110,150,190,.10)}
+#concept .bb::before{content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;
+  background:conic-gradient(from 210deg,rgba(140,200,255,.55),rgba(255,175,215,.45),rgba(255,236,160,.4),rgba(160,240,215,.42),rgba(170,165,255,.5),rgba(140,200,255,.55));
+  -webkit-mask:radial-gradient(circle,transparent 63%,#000 74%,#000 100%);mask:radial-gradient(circle,transparent 63%,#000 74%,#000 100%);opacity:.75}
+#concept .bbs--name .bb{background:radial-gradient(ellipse 34% 20% at 32% 22%,rgba(255,255,255,.95),rgba(255,255,255,0) 72%),
+    radial-gradient(circle at 74% 78%,rgba(255,255,255,.85) 0 2.5%,rgba(255,255,255,0) 7%),
+    radial-gradient(circle at 50% 50%,rgba(255,255,255,.05) 0 55%,rgba(215,195,238,.3) 78%,rgba(190,170,225,.5) 100%)}
+#concept .bbs--name .bb::before{background:conic-gradient(from 40deg,rgba(205,170,255,.55),rgba(255,190,205,.45),rgba(255,230,175,.4),rgba(175,225,250,.42),rgba(215,175,250,.5),rgba(205,170,255,.55))}
+#concept .bb::before{-webkit-mask:radial-gradient(circle,transparent 58%,rgba(0,0,0,.5) 72%,#000 92%);mask:radial-gradient(circle,transparent 58%,rgba(0,0,0,.5) 72%,#000 92%);opacity:1}
+#concept .bbs:not(.bbs--name) .bb{background:radial-gradient(ellipse 34% 20% at 32% 22%,rgba(255,255,255,.95),rgba(255,255,255,0) 72%),
+    radial-gradient(circle at 74% 78%,rgba(255,255,255,.9) 0 2.5%,rgba(255,255,255,0) 7%),
+    radial-gradient(circle at 50% 50%,rgba(225,242,252,.35) 0 50%,rgba(160,210,240,.38) 80%,rgba(120,180,225,.55) 100%)}
+#concept .bbs--name .bb{background:radial-gradient(ellipse 34% 20% at 32% 22%,rgba(255,255,255,.95),rgba(255,255,255,0) 72%),
+    radial-gradient(circle at 74% 78%,rgba(255,255,255,.9) 0 2.5%,rgba(255,255,255,0) 7%),
+    radial-gradient(circle at 50% 50%,rgba(246,236,252,.4) 0 50%,rgba(215,185,240,.4) 80%,rgba(180,150,225,.55) 100%)}
+/* 12/9 泡の動き：見えたら左→右の順にふわん（下から浮かんで少し大きくなる）→そのあと2つがちがうリズムでゆらゆら */
+@keyframes bbIn{from{opacity:0;transform:translateY(18px) scale(.86)}to{opacity:1;transform:none}}
+@keyframes bbFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes bbAnd{from{opacity:0}to{opacity:1}}
+#concept .bb{opacity:0}
+#concept .bb-and{opacity:0}
+#concept .is-show .bb{animation:bbIn 1.4s cubic-bezier(.2,.7,.2,1) .3s forwards}
+#concept .is-show .bb-and+.bb{animation:bbIn 1.4s cubic-bezier(.2,.7,.2,1) .65s forwards}/* 12/9 ゆらゆらは不要（Iさん）→出てくるだけ */
+#concept .is-show .bb-and{animation:bbAnd .8s ease 1.3s forwards}
+@media (prefers-reduced-motion:reduce){#concept .bb,#concept .bb-and{opacity:1;animation:none !important}}
+/* 12/9 「仕事の日も／休日も」は写真に重ねず、写真の下の白に左ぞろえ2行（Conceptの文と同じ17px・濃さ） */
+/* 12/9 2回目：Iさんのスケッチ＝顔の右に重ねて「仕事の日も」→右下に「休日も」の段ちがい */
+.band .band-copy--v{position:absolute;top:53%;left:auto;right:9%;padding:0;text-align:right;font-size:20px;line-height:1;letter-spacing:.08em;color:#2F3337;white-space:nowrap;text-shadow:0 0 8px rgba(255,255,255,.9),0 0 18px rgba(255,255,255,.7)}
+.band .band-copy--v span{display:block}
+.band .band-copy--v .bc-2{margin:12px 0 0}/* 12/9 右ぞろえ（「も」の位置をそろえる） */
+/* 12/9 日本語はNoto Sans JPに（Zen角はpaltが効かず、大きい見出しで文字がばらけて見にくかったため）。字間をつめ、うすい文字は少し濃く */
+:is(.sec-title,.concept-catch,.cta-title,.detail-title,.sec-lead,.cta-lead,.cn-txt,.band-copy,.model-catch){font-feature-settings:"palt"}
+:is(.detail-text,.cta-text,.model-text,.lineup-note,.shop-card,.concept-story){font-feature-settings:normal}
+:is(.sec-title,.concept-catch,.cta-title,.detail-title,.sec-lead,.cta-lead,.cc-pre,.cc-big,.cn-txt,.bb-t,.band-copy){letter-spacing:.04em !important}
+#concept .cc-pre,#details .sec-lead,#shop .cta-lead{color:#4A4A4A}
+#concept .bb-t{letter-spacing:.02em !important}/* 12/9 Concept作り直し：前半＝文字だけで静か（円なし・「リラックス」「リカバリー」は色だけ）／後半＝泡（AI画像）はRelax＋Axisの1回だけ・中央ぞろえでロゴが主役 */
+#concept .cc-main{display:block;font-size:26px;font-weight:500;line-height:1.6;letter-spacing:.04em;color:var(--ink);white-space:nowrap}
+#concept .cc-main em{font-style:normal;color:#4F7590}
+#concept .cn--center{margin-top:88px;text-align:center}
+#concept .cn--center .cn-txt{text-align:center}
+#concept .cn--center .bbs{margin:26px auto 22px}
+#concept .cn--center .bb{background:url(images/relaxis_bubble-clear_1024_1024.webp) center/141% no-repeat !important;box-shadow:none !important;mix-blend-mode:multiply}
+#concept .cn--center .bb::before{display:none}
+#concept .cn--center .bb-and{color:#8A949C}
+#concept .cn--center .cn-logo{flex-direction:column;align-items:center;gap:8px;margin:26px 0 10px}
+#concept .cn--center .cn-logo img{width:190px}
+#concept .cn--center .cn-yomi{padding:0;font-size:12px;letter-spacing:.2em}
+/* 12/9 上下で左/中央が混ざるとアンバランス→全部左ぞろえにそろえる（LPのほかのセクションも左）。泡もロゴも文字の頭に合わせる */
+#concept .cn--center{margin-top:64px;text-align:left}
+#concept .cn--center .cn-txt{text-align:left}
+#concept .cn--center .bbs{margin:22px 0 20px}
+#concept .cn--center .cn-logo{align-items:flex-start;margin:22px 0 10px}
+#concept .cn--center .cn-logo img{width:170px}
+#concept .cn--center .cn-yomi{padding-left:2px}
+/* 12/9 色はフレームの色の名前だけ（耳にかかる部分の色は出さない＝3つあると「結局どの色？」になる）。丸もフレームの色＋リム/七宝の点だけ */
+.sw-name .c-tip,.model-colors .c-tip,.colors-label small{display:none}
+.sw{background:var(--f)}
+.sw--shippo{background:linear-gradient(135deg,var(--f) 50%,var(--d,#1E1E1E) 50%)}
+.sw--shippo::after{display:none !important}
+.sw-name{min-height:0}
+/* 12/9 Concept：AIイメージの文字の位置・大きさ（全部中央・大きい見出し3行→小さい文→Relax＋Axisを縦に→ロゴ） */
+#concept .sec-head{text-align:center}
+#concept .sec-label{justify-content:center}
+#concept .sec-label::after{display:none}
+#concept .cv{text-align:center;margin-top:44px}
+#concept .cv .fade{transform:translateY(16px)}
+#concept .cv .fade.is-show{transform:none}
+#concept .cv-pre{display:block;font-size:15px;font-weight:400;letter-spacing:.06em;color:#4A4A4A;line-height:1.8}
+#concept .cv-big{display:block;margin-top:10px;font-size:34px;font-weight:500;line-height:1.4;letter-spacing:.04em;color:var(--ink);font-feature-settings:"palt"}
+#concept .cv-name{margin-top:52px}
+#concept .cv-txt{font-size:16px;line-height:1.8;letter-spacing:.06em;color:var(--ink)}
+#concept .cv-word{margin-top:14px;line-height:1.2}
+#concept .cv-word--axis{margin-top:0}
+#concept .cv-en{font-family:"Jost",sans-serif;font-weight:300;font-size:38px;letter-spacing:.02em;color:var(--ink)}
+#concept .cv-word--axis .cv-en{color:#6F8597}
+#concept .cv-ja{font-size:15px;color:var(--ink-sub);letter-spacing:.04em;margin-left:4px}
+#concept .cv-word--axis .cv-ja{color:#6F8597}
+#concept .cv-plus{font-family:"Jost",sans-serif;font-weight:200;font-size:30px;line-height:1.3;color:#8A949C}
+#concept .cv-logo{display:flex;flex-direction:column;align-items:center;margin-top:36px}
+#concept .cv-logo img{width:200px;height:auto;display:block}
+#concept .cv-yomi{align-self:center;margin:6px 0 0 120px;font-size:11px;letter-spacing:.16em;color:var(--ink-sub)}
+#concept .cv-logo+.cv-txt{margin-top:18px}
+/* 12/9 AIイメージ2回目：文字は3段だけ（見出し26/本文15/ロゴ）・名前の話は同じ大きさの3行・ロゴが最後・余白たっぷり・ラベルは下に小さい線 */
+#concept .sec-label{flex-direction:column;gap:12px}
+#concept .sec-label::after{display:block !important;width:14px;height:1px;background:#B5BDC3}
+#concept .cv{margin-top:64px}
+#concept .cv-pre{font-size:14px}
+#concept .cv-big{margin-top:14px;font-size:26px;font-weight:500;line-height:1.6;letter-spacing:.06em}
+#concept .cv-story{margin-top:72px;font-size:15px;line-height:2.1;letter-spacing:.04em;color:var(--ink)}
+#concept .cv-logo{margin-top:64px;display:flex;justify-content:center}
+#concept .cv-logo-in{position:relative;display:inline-block}
+#concept .cv-logo img{width:170px;height:auto;display:block}
+#concept .cv-yomi{position:absolute;right:0;top:-16px;margin:0;font-size:10px;letter-spacing:.16em;color:var(--ink-sub)}
+/* 12/9 Concept：シンプルすぎ→泡（AI画像）を画面のはしに大・中・小で浮かべる（文字にはかけない・ふわんと出る） */
+#concept{overflow:hidden}
+#concept .cv{position:relative}
+#concept .cv > :not(.cv-bb){position:relative;z-index:1}
+#concept .cv-bb{position:absolute;z-index:0;border-radius:50%;pointer-events:none;background:url(images/relaxis_bubble-clear_1024_1024.webp) center/141% no-repeat;mix-blend-mode:multiply}
+#concept .cv-bb--1{width:180px;height:180px;right:-118px;top:-70px}
+#concept .cv-bb--2{width:54px;height:54px;right:22px;top:212px}
+#concept .cv-story--end{margin-top:14px}
+/* 12/9 背景：まん中は白・はしにいくほどうすい水色（Iさんが作ったAI画像の色の感じをCSSで）→泡が透けて見える。上下は白に溶かしてほかのセクションとつなぐ */
+#concept{background:
+  linear-gradient(#fff 0,rgba(255,255,255,0) 14%,rgba(255,255,255,0) 86%,#fff 100%),
+  radial-gradient(ellipse 70% 55% at 50% 50%,#fff 0,#fff 45%,#F1F8FC 78%,#E6F3FA 100%)}
+/* 重い→グレーをやめて明るい水色に・はしだけ。泡は背景に透けるように（.cvの重なりの箱をなくす） */
+#concept .cv{z-index:auto !important}
+#concept .cv-bb{display:none !important}/* 12/9 泡はなし（Iさん）。HTMLは残してある */
+/* 12/9 背景は水面の光（B案）。白を55%重ねてうすく・上下は白に溶かす。CTAも同じ水面なので、CTAはあとで変える予定 */
+#concept{background:
+  linear-gradient(#fff 0,rgba(255,255,255,0) 12%,rgba(255,255,255,0) 88%,#fff 100%),
+  linear-gradient(rgba(255,255,255,.55),rgba(255,255,255,.55)),
+  url(images/relaxis_bg-water_768_1376.jpg) center/cover no-repeat}
+/* 泡を同じ形のコピーに見せない：向きを変える・小さい泡は少しぼかして奥に */
+#concept .cv-bb--1.is-show{transform:rotate(-24deg)}
+#concept .cv-bb--2.is-show{transform:scaleX(-1);filter:blur(.6px);opacity:.85}
+#concept .cv-bb--3.is-show{transform:rotate(140deg)}
+/* 余白を3分の2くらいに */
+#concept .cv-story{margin-top:52px}
+#concept .cv-logo{margin-top:46px}
+#concept .cv-story.cv-story--end{margin-top:14px}
+/* 12/9 読みがなはロゴの右上→eyewearの下に（リラクシス）で小さく中央 */
+#concept .cv-yomi{position:static;display:block;margin:8px 0 0;text-align:center;font-size:11px;letter-spacing:.14em}
+#concept .cv-bb--3{width:120px;height:120px;left:-78px;bottom:10px}
+#concept .cv-bb.fade{opacity:0;transform:translateY(14px) scale(.88);transition:opacity 1.6s ease,transform 1.8s cubic-bezier(.2,.7,.2,1)}
+#concept .cv-bb.fade.is-show{opacity:1;transform:none}
+#concept .cv-bb--2.fade{transition-delay:.4s}
+#concept .cv-bb--3.fade{transition-delay:.7s}
+/* 12/9 爽やかさ：アクセントの色を1つ（すんだ青）→ラベル・小さい線・数字・読みがなだけ。ボタンは黒のまま（Iさん）。見出しは少し細く（400）・色は青みのある紺グレー */
+:root{--acc:#3D86B8}
+.sec-label,.sec-label .en,.detail-num,#concept .cv-yomi{color:var(--acc) !important}
+.sec-label::after{background:var(--acc) !important}
+#concept .cv-big,.sec-title,.cta-title,.detail-title{font-weight:400 !important;color:#22313B !important}
+.detail-text,.cta-text,#shop .cta-lead,#details .sec-lead{color:#4C5A64 !important}
+#concept .cc-big:not(.cc-big--old){font-size:17px !important;font-weight:400 !important;letter-spacing:.04em !important;line-height:2 !important}
+#concept .cn{margin-top:60px}
+#concept .cn-txt{line-height:2}
+#concept .cn-logo{margin:22px 0 18px}
+/* 12/9 Details・CTAの見出しもConceptと同じ「前置き16px＋見出し32px」にそろえる（CTAの前置きも左ぞろえ） */
+#details .sec-lead,#shop .cta-lead{margin-top:16px;font-size:16px;font-weight:400;line-height:1.8;letter-spacing:.06em;color:var(--ink-sub);text-align:left}
+#shop .cta-lead{margin:0 0 10px}
+#details .sec-title,#shop .cta-title{margin-top:10px;font-size:32px;font-weight:500;line-height:1.5;letter-spacing:0;color:var(--ink);white-space:nowrap}
+/* 12/9 CTA：騒がしさを消して抜け感を出す（水面をうすく・見出しを小さく細く） */
+.cta::before{opacity:.32 !important}
+#shop .cta-title{font-size:26px !important;font-weight:300 !important;line-height:1.6;letter-spacing:.06em !important;margin-top:14px}
+#shop .cta-lead{font-size:14px !important;letter-spacing:.12em !important;color:#6B7880 !important}
+#shop .cta-text{margin-top:28px;font-size:15px !important;line-height:2 !important}
+/* 12/9 CTAの女性写真：頭の上と左右がぱつっと切れないよう、ふちをやわらかくぼかす */
+#shop .duo .duo-b img{
+  -webkit-mask-image:linear-gradient(rgba(0,0,0,0) 0,#000 36%,#000 62%,rgba(0,0,0,0) 100%) !important;
+  mask-image:linear-gradient(rgba(0,0,0,0) 0,#000 36%,#000 62%,rgba(0,0,0,0) 100%) !important;}
+#shop.sec.cta{padding-top:24px}#details.sec.details{padding-bottom:72px}
+#shop .duo{margin-top:0}
+/* 12/9 本を読む写真：上と右がぱつっと切れていた（2つのぼかしが「足し算」になっていた）→重なったところだけ残す */
+.band img{
+  -webkit-mask-image:linear-gradient(to left,rgba(0,0,0,0) 0%,#000 30%),linear-gradient(rgba(0,0,0,0) 0%,#000 24%,#000 78%,rgba(0,0,0,0) 100%) !important;
+  -webkit-mask-composite:source-in !important;
+  mask-image:linear-gradient(to left,rgba(0,0,0,0) 0%,#000 30%),linear-gradient(rgba(0,0,0,0) 0%,#000 24%,#000 78%,rgba(0,0,0,0) 100%) !important;
+  mask-composite:intersect !important}
+.band-img.fade{opacity:0;transform:translateY(32px) scale(1.02);transition:opacity 2s ease,transform 2.4s cubic-bezier(.2,.7,.2,1) !important}
+.band-img.fade.is-show{opacity:1;transform:none}
+/* 12/9 CTAは写真なし（A）：言葉とボタンだけ。写真のHTMLは残す */
+#shop .duo{display:none !important}
+#shop.sec.cta{padding-top:96px !important}
+#shop .duo + *{margin-top:0 !important}
+/* 12/9 PC左の商品写真：背景のうすい灰色の四角を消す（白になじませる） */
+.side-left-img img{mix-blend-mode:multiply;filter:brightness(1.015)}
+/* 12/9 小さい文字を40代以上でも読みやすく（1px大きく・少し濃く） */
+.lineup-note{font-size:13px !important;color:#4C5A64 !important;line-height:1.9}
+.must{font-size:12px !important;color:#4C5A64 !important}
+/* 12/9 セクション全体がふわっと出る（下から少し浮かびながら・ゆっくり） */
+.sec-in{opacity:0;transform:translateY(28px);transition:opacity 1.6s ease,transform 1.8s cubic-bezier(.2,.7,.2,1)}
+.sec-in.is-in{opacity:1;transform:none}
+/* 12/9 FV：切りかえを少し早く（2秒→1.4秒）・右下の印は押せるように（押しやすい広さ） */
+.fv-slide{transition:opacity 1.4s ease}
+.fv-num span:not(.bar){cursor:pointer;position:relative}
+.fv-num span:not(.bar)::before{content:"";position:absolute;inset:-12px -6px}
+.fv-num span:not(.bar):hover{background:#666}
+.fv-num span:not(.bar):focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+/* 12/9 黒ボタンはカーソルを合わせると白黒反転（うすくするのはやめる） */
+.btn,.side-right-btn,.shop-zip-btn,.shop-btn-web,.shop-btn-tel,.float-shop a{transition:background-color .3s ease,color .3s ease,box-shadow .3s ease !important}
+@media (hover:hover){
+  .btn:hover,.side-right-btn:hover,.shop-zip-btn:hover,.shop-btn-web:hover,.float-shop a:hover{opacity:1 !important;background:#fff !important;color:var(--ink) !important;box-shadow:inset 0 0 0 1px var(--ink) !important}
+  .shop-btn-tel:hover{opacity:1 !important;background:var(--ink) !important;color:#fff !important}
+  :is(.btn,.side-right-btn,.shop-zip-btn,.shop-btn-web,.shop-btn-tel,.float-shop a):hover *{color:inherit !important}
+}
+/* 12/10 ラベルは2種類に：Conceptだけ中央＋下に線／ほかは左＋右に短い横線（Shopもそろえる） */
+#shop-search .sec-head{text-align:left}
+#shop-search .sec-head::before{display:none}
+#shop-search .sec-label{flex-direction:row;align-items:center;justify-content:flex-start;gap:14px}
+#shop-search .sec-label::after{width:32px;height:1px}
+#shop-search .shop-note{text-align:left}
+/* 12/10 Detailsの写真は小さく・正方形（A案）：重さを減らして余白をとる */
+#details .detail-img{margin:0 auto !important;width:76% !important}
+#details .detail-img img{aspect-ratio:1/1 !important;object-fit:cover;border-radius:6px}
+/* 12/10 押しやすく：色の丸（見た目20px）は押せる範囲だけ広げる／「地図・営業時間を見る」は上下に余白 */
+#lineup .sw::after,#lineup .sw--shippo::after{content:"" !important;display:block !important;position:absolute;left:-7px !important;top:-7px !important;right:-7px;bottom:-7px;width:auto !important;height:auto !important;background:transparent !important;border-radius:50%}
+.shop-map{padding:10px 0;margin-top:-2px}
+/* 12/10 FV：ロゴの上に「新発売｜アイメガネ特選販売」を1回だけ（小さく・アクセントの青） */
+.fv-badge{display:flex;align-items:center;justify-content:center;gap:12px;margin:0 0 14px;font-size:12px;letter-spacing:.16em;color:var(--acc);font-feature-settings:"palt"}
+.fv-badge i{display:block;width:1px;height:11px;background:currentColor;opacity:.6}
+/* 12/10 新発売・特選販売はFVでなくLINE UPの見出しに（FVに入れたらダサくなった） */
+/* 12/10 幅769〜1023px（小さいノートPC・タブレット横）は左右のパネルが消えるのに白帯も出ず、アイメガネ×phitenがどこにも出なかった→真ん中の列の上に白帯を出す */
+@media (min-width:769px) and (max-width:1023px){
+  .sp-bar{display:flex;align-items:center;justify-content:center;gap:14px;position:fixed;top:0;left:0;right:0;margin:0 auto;max-width:480px;z-index:60;height:52px;background:rgba(255,255,255,.96);box-shadow:0 1px 0 rgba(0,0,0,.06)}
+  .sp-bar a{display:block;line-height:0}
+  .sp-bar a img{height:19px;width:auto;display:block;transform:translateY(-2px)}
+  .sp-bar > img[alt="phiten"]{height:16px;width:auto;display:block;transform:translateY(1px)}
+  .sp-bar .x{font-family:"Montserrat",sans-serif;font-weight:300;font-size:12px;color:#9A9A9A;line-height:1}
+  .main{padding-top:52px}
+  section[id]{scroll-margin-top:52px}
+}
+/* 12/10 色：明るい青はリンクっぽい→落ち着いた青に／（リラクシス）はグレー */
+:root{--acc:#4A7A99}
+#concept .cv-yomi{color:#8A949B !important}
+/* 12/10 Conceptも左ぞろえに（ラベルはほかと同じ「左＋右に短い横線」・ロゴも左） */
+#concept .sec-head{text-align:left !important}
+#concept .sec-label{flex-direction:row !important;align-items:center;justify-content:flex-start !important;gap:14px !important}
+#concept .sec-label::after{display:block !important;width:32px !important;height:1px !important}
+#concept .cv{text-align:left !important}
+#concept .cv-logo{justify-content:flex-start !important;align-items:flex-start !important}
+/* 12/10 Concept見出し：大きいのは「リラックス」「リカバリー」だけ（と・も・考えたいは小さく）／行間をつめる／前置きと見出しを近づけてひとかたまりに */
+#concept .cv-big{margin-top:4px !important;font-size:20px !important;line-height:1.55 !important;letter-spacing:.04em !important}
+#concept .cv-big .kw{font-size:28px;letter-spacing:.02em}
+#concept .cv-story{line-height:1.85 !important}
+#concept .cv-story:not(.cv-story--end){margin-top:32px !important}/* 「考えたい」と「その思いから」の間が広すぎた（52px→32px） */
+#lineup .sec-lead{margin-top:16px;font-size:16px;font-weight:400;line-height:1.8;letter-spacing:.06em;color:#4C5A64;text-align:left}
+#lineup .sec-title{margin-top:10px;font-size:32px;font-weight:400;line-height:1.5;letter-spacing:0;color:#22313B}
+/* 12/10 LINE UP B：1列で大きく（JINS風・枠なし・横めくりなし） */
+#lineup .lu{margin:0 !important;padding:0 !important;overflow:visible !important}
+#lineup .lu-track{display:grid !important;grid-template-columns:1fr;gap:56px;overflow:visible !important;transform:none !important;scroll-snap-type:none !important;padding:0 !important;margin:28px 0 0 !important}
+#lineup .model{width:auto !important;min-width:0 !important;flex:none !important;border:none !important;box-shadow:none !important;background:transparent !important;padding:0 !important;margin:0 !important}
+#lineup .lu-ctrl{display:none !important}
+#lineup .model-img{background:transparent !important;border:none !important;margin:0 -8px}
+#lineup .model-img img{mix-blend-mode:multiply}
+#lineup .model-open{right:8px}
+#lineup .model-head{display:flex !important;justify-content:space-between;align-items:baseline;margin-top:4px !important;padding:0 0 10px !important;border-bottom:1px solid #DDE3E7 !important}
+#lineup .model-name{font-size:22px !important}
+#lineup .model-colors{margin-top:12px !important}
+/* 12/10 LINE UP B：＋をやめて「くわしく ＋」を型番の右に。型番と形は2段にして窮屈さをなくす */
+#lineup .model-open{display:none !important}
+#lineup .lu-track{gap:72px !important}
+#lineup .model-head{display:grid !important;grid-template-columns:1fr auto;column-gap:12px;align-items:center;margin-top:12px !important;padding:0 0 14px !important}
+#lineup .model-name{grid-column:1;grid-row:1;line-height:1.3}
+#lineup .model-spec{grid-column:1;grid-row:2;margin-top:4px !important;font-size:13px}
+#lineup .model-head::after{content:"くわしく　＋";grid-column:2;grid-row:1 / span 2;font-size:12px;letter-spacing:.08em;color:#6B7780;white-space:nowrap}
+#lineup .model-colors{margin-top:18px !important}
+/* 12/10 LINE UP：くわしくはモーダルでなく、色の下にその場で開く */
+#lineup .model{display:flex !important;flex-direction:column}
+#lineup .model-img{order:1}#lineup .model-head{order:2}#lineup .model-colors{order:3}
+#lineup .lu .model-more,#lineup .model-more{display:block !important;order:4;margin-top:0 !important}
+#lineup .model-more summary{display:none !important}
+#lineup .model-more[open]{margin-top:24px !important;padding-top:20px;border-top:1px solid #EEF1F3;animation:moreIn .5s ease}
+@keyframes moreIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+#lineup .model-more .model-catch{margin-top:0 !important;font-size:16px;font-weight:400;letter-spacing:.06em;color:#22313B}
+#lineup .model-more .model-text{margin-top:10px;font-size:14px;line-height:2;letter-spacing:.04em;color:#4C5A64;max-width:30em}
+#lineup .model:has(.model-more[open]) .model-head::after{content:"とじる　－"}
+/* 12/10 LINE UP：前置きと1本目を近づける／くわしくは下の行（形・サイズ）にそろえる */
+#lineup .lu-track{margin-top:4px !important}
+#lineup .model-head::after{align-self:end;line-height:1.6}
+/* 12/10 FV：キャッチをスマホにも出す＋名前の由来を1行／Concept：思い→答え（名前の話はFVへ） */
+.fv-title .fv-name{margin-top:10px;font-size:11px;letter-spacing:.12em;opacity:.8}
+@media (max-width:1023px){.fv-title .fv-catch{display:block !important;margin-top:18px !important;font-size:15px !important;line-height:1.9 !important;letter-spacing:.1em !important;color:#22313B !important;text-align:center}.fv-title .fv-name{text-align:center;color:#4C5A64}}
+#concept .cv-body{margin-top:32px;font-size:15px;line-height:2;letter-spacing:.04em;color:#4C5A64;text-align:left}
+/* 12/10 Concept見出し：字間が詰まって見えるので広げる */
+#concept .cv-big{letter-spacing:.08em !important}
+#concept .cv-big .kw{letter-spacing:.08em}
+/* 12/10 Concept本文：ことばの途中で改行しない（auto-phrase）・2段落に分ける */
+#concept .cv-body{word-break:auto-phrase}
+#concept .cv-body--2{margin-top:14px !important}
+#concept .cv-body{font-size:clamp(13px,3.9vw,15px)}
+@media (min-width:1024px){#concept .cv-body{font-size:15px}}
+/* 12/10 Concept：ラベルとの間を詰める／ファイテンの技術だけ濃い色／最後の1文をしめに */
+#concept .sec-head{margin-bottom:0 !important;padding-bottom:0 !important}
+#concept .cv{margin-top:0 !important;padding-top:0 !important}
+#concept .cv-catch{margin-top:16px !important}
+#concept .cv-body .em{color:#22313B;letter-spacing:.06em}
+#concept .cv-body--2{margin-top:22px !important;color:#22313B}
+/* 12/10 LINE UP くわしく：上の線をなくす／ことばの切れ目で改行／見出しと本文の間 */
+#lineup .model-more[open]{border-top:none !important;padding-top:0 !important;margin-top:28px !important}
+#lineup .model-more .model-catch{font-size:17px !important;line-height:1.6}
+#lineup .model-more .model-text{margin-top:14px !important;word-break:auto-phrase}
+/* 12/10 FV：スクロールで男性に切りかえ→見せてから下へ */
+.fv-pin{position:sticky;top:48px;z-index:1;background:#fff}
+.fv-hold{height:60vh;height:60svh}
+@media (min-width:1024px){.fv-pin{top:0}}
+.fv-slide{transition:opacity 1.2s ease}
+@media (prefers-reduced-motion: reduce){.fv-pin{position:relative;top:auto}.fv-hold{display:none}}
+/* 12/10 Details：見出しを26pxに／写真との間を詰める／写真は4:5で切れないように */
+#details .sec-title{font-size:26px !important;line-height:1.6 !important}
+#details .sec-head{margin-bottom:0 !important;padding-bottom:0 !important}
+#details .sec-head + .detail{margin-top:48px !important;padding-top:0 !important}
+#details .detail-img{aspect-ratio:4/5 !important;height:auto !important}
+#details .detail-img img{width:100% !important;height:100% !important;object-fit:cover !important;object-position:50% 50% !important;transform:none !important}
+/* 12/10 価格（チラシと同じ：メガネ一式 33,550円（税込）） */
+#lineup .lu-price{margin-top:14px;display:flex;align-items:baseline;gap:2px;color:#22313B;font-size:14px;letter-spacing:.06em}
+#lineup .lu-price .num{margin-left:12px;font-family:"Montserrat",sans-serif;font-weight:400;font-size:30px;letter-spacing:.02em;line-height:1}
+#lineup .lu-price .yen{font-size:15px}
+#lineup .lu-price .tax{font-size:12px;color:#6B7780}
 </style>
-<!-- 12/4 Adobe Fonts（Webプロジェクト「Relaxis」）：DNP 秀英角ゴシック銀 L=400 / M=500 / B=600 -->
-<script>(function(d){var config={kitId:'ohs7zvf',scriptTimeout:3000,async:true},h=d.documentElement,t=setTimeout(function(){h.className=h.className.replace(/\bwf-loading\b/g,'')+' wf-inactive';},config.scriptTimeout),tk=d.createElement('script'),f=false,s=d.getElementsByTagName('script')[0],a;h.className+=' wf-loading';tk.src='https://use.typekit.net/'+config.kitId+'.js';tk.async=true;tk.onload=tk.onreadystatechange=function(){a=this.readyState;if(f||a&&a!='complete'&&a!='loaded')return;f=true;clearTimeout(t);try{Typekit.load(config)}catch(e){}};s.parentNode.insertBefore(tk,s)})(document);</script>
+<!-- 12/9 日本語フォントは Zen Kaku Gothic New（Google Fonts）に変更・Adobe Fonts（秀英角ゴシック銀 kit ohs7zvf）は外した -->
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #F3EEE6; display: flex; align-items: center; justify-content: center; padding: 20px; }
   .preview-gate-box { background: #FFFDF9; border-radius: 14px; box-shadow: 0 4px 24px rgba(120,100,70,.10); padding: 36px 28px; width: 100%; max-width: 340px; text-align: center; font-family: "Zen Maru Gothic", sans-serif; }
@@ -721,9 +1148,9 @@ body{font-feature-settings:normal}
 
 <!-- 左：固定の商品写真 -->
 <aside class="side-left">
-  <div class="side-left-img"><img src="images/relaxis_re0002-gdbr_1536_2028.png" alt="Relaxis eyewear Re0002 マットゴールド／ダークブラウン"></div>
+  <div class="side-left-img"><img src="images/relaxis_re0002-gdbr_900_1188.webp" alt="Relaxis eyewear Re0002 マットゴールド／ダークブラウン"></div>
   <div class="side-left-brand">
-    <p class="side-left-logo">Relaxis<small>EYEWEAR</small></p>
+    <p class="side-left-logo"><img src="images/relaxis_logo-stack.svg" alt="Relaxis eyewear" width="281" height="138"></p>
     <p class="side-left-collab"><img src="images/logo-aimegane-trim.png" alt="アイメガネ"><span class="x">×</span><img src="images/logo-phiten.png" alt="phiten"></p>
   </div>
 </aside>
@@ -735,11 +1162,11 @@ body{font-feature-settings:normal}
       <a href="#concept"><span class="m-en">Concept</span></a>
       <a href="#lineup"><span class="m-en">Line up</span></a>
       <a href="#details"><span class="m-en">Details</span></a>
-      <a href="#shop"><span class="m-en">Shop</span></a>
+      <a href="#shop-search" data-cta-location="menu_shop"><span class="m-en">Shop</span></a>
     </nav>
     <div class="side-right-sub">
       <a class="side-right-logo" href="https://www.aimegane.com/"><img src="images/logo-aimegane.png" alt="アイメガネ"></a>
-      <a class="side-right-btn" href="#">お近くの店舗をさがす</a>
+      <a class="side-right-btn" href="#shop-search" data-cta-location="pc_side">お近くの店舗をさがす</a>
     </div>
   </div>
 </aside>
@@ -747,15 +1174,22 @@ body{font-feature-settings:normal}
 <!-- 真ん中：スクロールするカラム -->
 <main class="main">
 
+  <!-- 12/9 スマホだけ：上に白帯（アイメガネ×phiten）をずっと固定 -->
+  <div class="sp-bar"><a href="https://www.aimegane.com/"><img src="images/logo-aimegane-trim.png" alt="アイメガネ"></a><span class="x">×</span><img src="images/logo-phiten.png" alt="phiten"></div>
+
   <!-- FV -->
   <div class="fv">
+    <!-- 12/10 スクロールしたら男性に切りかわり、見せてから下へ進む（写真をしばらく止める） -->
+    <div class="fv-pin">
     <div class="fv-slides">
       <a class="fv-logo" href="https://www.aimegane.com/"><img src="images/logo-aimegane.png" alt="アイメガネ"></a>
-      <div class="fv-slide fv-slide--woman is-active"><img src="images/relaxis_fv-woman-glasses_1408_768.png" alt="Re0002をかけて窓辺のソファでくつろぐ女性"></div>
-      <div class="fv-slide fv-slide--man"><img src="images/relaxis_fv-man-reading-sp_768_1376.png" alt="窓辺のソファで本を読む男性"></div>
-      <div class="fv-title"><p class="fv-brand">Relaxis<small>EYEWEAR</small></p><p class="fv-catch">リラックスとリカバリーを<br>日常の軸に</p></div>
+      <div class="fv-slide fv-slide--woman is-active"><img src="images/relaxis_fv-woman-glasses_1408_768.webp" alt="Re0002をかけて窓辺のソファでくつろぐ女性"></div>
+      <div class="fv-slide fv-slide--man"><img src="images/relaxis_fv-man-reading-sp_768_1376.webp" alt="窓辺のソファで本を読む男性"></div>
+      <div class="fv-title"><p class="fv-logo-sp"><img src="images/relaxis_logo-stack.svg" alt="Relaxis eyewear" width="281" height="138"></p><p class="fv-brand">Relaxis<small>EYEWEAR</small></p><p class="fv-catch">リラックスとリカバリーを、<br>日常の軸に。</p><p class="fv-name">Relax（リラックス）＋ Axis（軸）</p></div>
     </div>
     <p class="fv-num"><span class="now">01</span><span class="bar"></span><span>02</span></p>
+    </div>
+    <div class="fv-hold" aria-hidden="true"></div>
     <div class="fv-copy">
       <p class="fv-partner"><img src="images/logo-aimegane-trim.png" alt="アイメガネ"><span class="x">×</span><img src="images/logo-phiten.png" alt="phiten"></p>
     </div>
@@ -770,47 +1204,67 @@ body{font-feature-settings:normal}
   <section class="sec concept" id="concept">
     <div class="cfx" aria-hidden="true"><div class="cfx-in"><span class="cfx-bg cfx-bg--1 is-on"></span></div><span class="cfx-fade cfx-fade--t"></span><span class="cfx-fade cfx-fade--b"></span></div>
     <div class="sec-head"><p class="sec-label en fade">Concept</p></div>
-    <h2 class="concept-catch fade"><span class="nb">一日中かけるメガネだから</span><br><span class="nb">リラックスとリカバリーのことも考えたい</span></h2>
-    <div class="concept-story fade">
-      <p>Relaxis（リラクシス）は、<br>「Relax（リラックス）」と「Axis（軸）」を<br>合わせた名前です。</p>
+    <!-- 12/9 「〇（泡）のなかったころ」に一旦戻す。泡＋ロゴ版は下のコメントに残してある -->
+    <!-- 12/9 AIのイメージ（中央ぞろえ・文字の大きさのメリハリ）で組み直し -->
+    <div class="cv">
+      <span class="cv-bb cv-bb--1 fade" aria-hidden="true"></span><span class="cv-bb cv-bb--2 fade" aria-hidden="true"></span><span class="cv-bb cv-bb--3 fade" aria-hidden="true"></span>
+      <h2 class="cv-catch fade"><span class="cv-pre">一日中かけるメガネだから</span><span class="cv-big"><span class="kw">リラックス</span>と<span class="kw">リカバリー</span>の<br>ことも考えたい</span></h2>
+      <p class="cv-body fade">メガネが顔に触れるのは、<br>鼻あてと、耳にかかる先端部分の2か所。<br>そこに、世界のトップアスリートからも<br>信頼を集める<span class="em">ファイテン社の独自技術</span><br><span class="em">「ミクロチタンボール」</span>を採用しました。</p>
+      <p class="cv-body cv-body--2 fade">身に着けることで、お顔回りの<br>リラックスとリカバリーをサポートします。</p>
     </div>
+    <!-- 泡なし版（12/9 昼）
+    <h2 class="concept-catch fade"><span class="cc-pre">一日中かけるメガネだから</span><span class="cc-big cc-big--old">リラックスと<br>リカバリーの<br>ことも考えたい</span></h2>
     <p class="concept-axis fade" aria-hidden="true">Relax<span>+</span>Axis</p>
-    <figure class="concept-photo fade"><img src="images/relaxis_fv-man-glasses_1698_926.png" alt="メガネをかけて窓辺でコーヒーを飲む男性"></figure>
+    <div class="concept-story fade">
+      <p>Relaxis<span class="yomi">（リラクシス）</span>は、<br>「Relax<span class="yomi">（リラックス）</span>」と「Axis<span class="yomi">（軸）</span>」を<br>合わせた名前です。</p>
+    </div> -->
+    <!-- 泡＋ロゴ版（12/9）
+    <h2 class="concept-catch fade"><span class="cc-pre">一日中かけるメガネだから</span><span class="cc-main"><em>リラックス</em>と<em>リカバリー</em>も<br>考えたい</span></h2>
+    <div class="cn cn--center fade">
+      <p class="cn-txt">その思いから</p>
+      <p class="bbs bbs--name"><span class="bb"><span class="bb-t"><span class="bb-en">Relax</span><span class="bb-ja">リラックス</span></span></span><span class="bb-and">+</span><span class="bb"><span class="bb-t"><span class="bb-en">Axis</span><span class="bb-ja">軸</span></span></span></p>
+      <p class="cn-txt">を合わせて</p>
+      <p class="cn-logo"><img src="images/relaxis_logo.svg" alt="Relaxis" width="281" height="84"><span class="cn-yomi">（リラクシス）</span></p>
+      <p class="cn-txt">と名づけました</p>
+    </div> -->
+    <!-- 12/9 Conceptの下の写真は一旦なし（新しい画像ができたらここに戻す）
+    <figure class="concept-photo fade"><img src="images/relaxis_fv-man-glasses_1600_873.webp" alt="メガネをかけて窓辺でコーヒーを飲む男性"></figure> -->
   </section>
 
   <!-- ラインナップ -->
   <section class="sec lineup" id="lineup">
     <div class="sec-head">
       <p class="sec-label en fade">Line up</p>
-    </div>
+      <p class="sec-lead fade">新発売｜アイメガネ独占販売</p>
+      <p class="lu-price fade">メガネ一式<span class="num">33,550</span><span class="yen">円</span><span class="tax">（税込）</span></p>    </div>
     <div class="lu fade">
     <div class="lu-track" tabindex="0" aria-label="ラインナップ（左右にスワイプ）">
     <article class="model">
       <div class="model-img"><img src="images/relaxis_re0001-c1-fit_1600_900.jpg" alt="Re0001 カラー01" loading="lazy"></div>
       <div class="model-head"><p class="model-name">Re0001</p><p class="model-spec">オーバル ／ サイズ48</p></div>
       <details class="model-more"><summary>くわしく見る</summary><h3 class="model-catch">質感を選べる、三つの表情。</h3><p class="model-text">丸みのあるオーバル型の、落ち着いた形です。細かな筋目を入れた仕上げや、黒の樹脂七宝をあしらったマットゴールドなど、仕上げの違う3色から選べます。軽やかなバランスで、毎日の服装に自然になじみます。</p></details>
-      <div class="model-colors"><p class="colors-label"><span class="en">COLOR</span><small>フレームの色／耳にかかる部分の色</small></p><div class="swatches"><button type="button" class="sw is-active sw--shippo" data-img="images/relaxis_re0001-c1-fit_1600_900.jpg" style="--t:#5A3A2A;--f:#C9A983;--d:#3E2620;" data-frame="カラー3" data-tip="ダークブラウン" aria-label="01 カラー3／ダークブラウン" aria-pressed="true"><span class="sw-no">01</span></button><button type="button" class="sw" data-img="images/relaxis_re0001-c2-fit_1600_900.jpg" style="--t:#2E3230;--f:#BDBDBA;" data-frame="シルバー・筋目仕上げ" data-tip="ダークグレー" aria-label="02 シルバー・筋目仕上げ／ダークグレー" aria-pressed="false"><span class="sw-no">02</span></button><button type="button" class="sw sw--shippo" data-img="images/relaxis_re0001-c3-fit_1600_900.jpg" style="--t:#2E3230;--f:#C9A983;--d:#1E1E1E;" data-frame="マットゴールド・黒の樹脂七宝" data-tip="ブラック" aria-label="03 マットゴールド・黒の樹脂七宝／ブラック" aria-pressed="false"><span class="sw-no">03</span></button></div><p class="sw-name"><span class="c-frame">カラー3</span><span class="c-tip">ダークブラウン</span></p></div>
+      <div class="model-colors"><p class="colors-label"><span class="en">COLOR</span><small>フレームの色／耳にかかる部分の色</small></p><div class="swatches"><button type="button" data-cta-location="lineup_color" class="sw is-active sw--shippo" data-img="images/relaxis_re0001-c1-fit_1600_900.jpg" style="--t:#5A3A2A;--f:#D2BA9E;--d:#3E2620;" data-frame="シャーリングゴールド×ブラウン" data-tip="ブラウン" aria-label="01 シャーリングゴールド×ブラウン" aria-pressed="true"><span class="sw-no">01</span></button><button type="button" data-cta-location="lineup_color" class="sw" data-img="images/relaxis_re0001-c2-fit_1600_900.jpg" style="--t:#2E3230;--f:#BDBDBA;" data-frame="シャーリングシルバー" data-tip="グレー" aria-label="02 シャーリングシルバー" aria-pressed="false"><span class="sw-no">02</span></button><button type="button" data-cta-location="lineup_color" class="sw sw--shippo" data-img="images/relaxis_re0001-c3-fit_1600_900.jpg" style="--t:#2E3230;--f:#C9A983;--d:#1E1E1E;" data-frame="マットゴールド×ブラック" data-tip="ブラック" aria-label="03 マットゴールド×ブラック" aria-pressed="false"><span class="sw-no">03</span></button></div><p class="sw-name"><span class="c-frame">シャーリングゴールド×ブラウン</span><span class="c-tip">ブラウン</span></p></div>
     </article>
 
     <article class="model">
       <div class="model-img"><img src="images/relaxis_re0002-c1-fit_1600_900.jpg" alt="Re0002 カラー01" loading="lazy"></div>
       <div class="model-head"><p class="model-name">Re0002</p><p class="model-spec">ボストン ／ サイズ48</p></div>
       <details class="model-more"><summary>くわしく見る</summary><h3 class="model-catch">落ち着きのある、大人のゴールド。</h3><p class="model-text">ゆったりとしたボストン型に、つやを抑えたマットゴールドを合わせました。耳にかかる部分がブラウンのモデルはやわらかく、黒の樹脂七宝のモデルは引き締まった印象です。スーツにも休日の服装にも合わせやすい一本です。</p></details>
-      <div class="model-colors"><p class="colors-label"><span class="en">COLOR</span><small>フレームの色／耳にかかる部分の色</small></p><div class="swatches"><button type="button" class="sw is-active sw--shippo" data-img="images/relaxis_re0002-c1-fit_1600_900.jpg" style="--t:#5A3A2A;--f:#C9A983;--d:#3E2620;" data-frame="カラー2" data-tip="ダークブラウン" aria-label="01 カラー2／ダークブラウン" aria-pressed="true"><span class="sw-no">01</span></button><button type="button" class="sw" data-img="images/relaxis_re0002-c2-fit_1600_900.jpg" style="--t:#5A3A2A;--f:#C9A983;" data-frame="マットゴールド" data-tip="ダークブラウン" aria-label="02 マットゴールド／ダークブラウン" aria-pressed="false"><span class="sw-no">02</span></button><button type="button" class="sw sw--shippo" data-img="images/relaxis_re0002-c3-fit_1600_900.jpg" style="--t:#2E3230;--f:#C9A983;--d:#1E1E1E;" data-frame="マットゴールド・黒の樹脂七宝" data-tip="ブラック" aria-label="03 マットゴールド・黒の樹脂七宝／ブラック" aria-pressed="false"><span class="sw-no">03</span></button></div><p class="sw-name"><span class="c-frame">カラー2</span><span class="c-tip">ダークブラウン</span></p></div>
+      <div class="model-colors"><p class="colors-label"><span class="en">COLOR</span><small>フレームの色／耳にかかる部分の色</small></p><div class="swatches"><button type="button" data-cta-location="lineup_color" class="sw is-active sw--shippo" data-img="images/relaxis_re0002-c1-fit_1600_900.jpg" style="--t:#5A3A2A;--f:#D2BA9E;--d:#3E2620;" data-frame="シャーリングゴールド×ブラウン" data-tip="ブラウン" aria-label="01 シャーリングゴールド×ブラウン" aria-pressed="true"><span class="sw-no">01</span></button><button type="button" data-cta-location="lineup_color" class="sw" data-img="images/relaxis_re0002-c2-fit_1600_900.jpg" style="--t:#5A3A2A;--f:#C9A983;" data-frame="マットゴールド" data-tip="ブラウン" aria-label="02 マットゴールド" aria-pressed="false"><span class="sw-no">02</span></button><button type="button" data-cta-location="lineup_color" class="sw sw--shippo" data-img="images/relaxis_re0002-c3-fit_1600_900.jpg" style="--t:#2E3230;--f:#C9A983;--d:#1E1E1E;" data-frame="マットゴールド×ブラック" data-tip="ブラック" aria-label="03 マットゴールド×ブラック" aria-pressed="false"><span class="sw-no">03</span></button></div><p class="sw-name"><span class="c-frame">シャーリングゴールド×ブラウン</span><span class="c-tip">ブラウン</span></p></div>
     </article>
 
     <article class="model">
       <div class="model-img"><img src="images/relaxis_re0003-c1-fit_1600_900.jpg" alt="Re0003 カラー01" loading="lazy"></div>
       <div class="model-head"><p class="model-name">Re0003</p><p class="model-spec">ウェリントン ／ サイズ49</p></div>
       <details class="model-more"><summary>くわしく見る</summary><h3 class="model-catch">モノトーンで、知的に。</h3><p class="model-text">ブラック、アンティークグレー、筋目仕上げのシルバー。グレー系でまとめた、やわらかなウェリントン型です。すっきりと知的な印象をつくります。しっかりとしたかけ心地を求める方に。</p></details>
-      <div class="model-colors"><p class="colors-label"><span class="en">COLOR</span><small>フレームの色／耳にかかる部分の色</small></p><div class="swatches"><button type="button" class="sw is-active sw--shippo" data-img="images/relaxis_re0003-c1-fit_1600_900.jpg" style="--t:#2E3230;--f:#C9A983;--d:#1E1E1E;" data-frame="カラー1" data-tip="ブラック" aria-label="01 カラー1／ブラック" aria-pressed="true"><span class="sw-no">01</span></button><button type="button" class="sw sw--shippo" data-img="images/relaxis_re0003-c2-fit_1600_900.jpg" style="--t:#2E3230;--f:#5E5E5C;--d:#1E1E1E;" data-frame="アンティークグレー・黒の樹脂七宝" data-tip="ダークグレー" aria-label="02 アンティークグレー・黒の樹脂七宝／ダークグレー" aria-pressed="false"><span class="sw-no">02</span></button><button type="button" class="sw" data-img="images/relaxis_re0003-c3-fit_1600_900.jpg" style="--t:#2E3230;--f:#BDBDBA;" data-frame="シルバー・筋目仕上げ" data-tip="ダークグレー" aria-label="03 シルバー・筋目仕上げ／ダークグレー" aria-pressed="false"><span class="sw-no">03</span></button></div><p class="sw-name"><span class="c-frame">カラー1</span><span class="c-tip">ブラック</span></p></div>
+      <div class="model-colors"><p class="colors-label"><span class="en">COLOR</span><small>フレームの色／耳にかかる部分の色</small></p><div class="swatches"><button type="button" data-cta-location="lineup_color" class="sw is-active sw--shippo" data-img="images/relaxis_re0003-c1-fit_1600_900.jpg" style="--t:#2E3230;--f:#C9A983;--d:#1E1E1E;" data-frame="マットゴールド×ブラック" data-tip="ブラック" aria-label="01 マットゴールド×ブラック" aria-pressed="true"><span class="sw-no">01</span></button><button type="button" data-cta-location="lineup_color" class="sw sw--shippo" data-img="images/relaxis_re0003-c2-fit_1600_900.jpg" style="--t:#2E3230;--f:#5E5E5C;--d:#1E1E1E;" data-frame="アンティークグレー×ブラック" data-tip="グレー" aria-label="02 アンティークグレー×ブラック" aria-pressed="false"><span class="sw-no">02</span></button><button type="button" data-cta-location="lineup_color" class="sw" data-img="images/relaxis_re0003-c3-fit_1600_900.jpg" style="--t:#2E3230;--f:#BDBDBA;" data-frame="シャーリングシルバー" data-tip="グレー" aria-label="03 シャーリングシルバー" aria-pressed="false"><span class="sw-no">03</span></button></div><p class="sw-name"><span class="c-frame">マットゴールド×ブラック</span><span class="c-tip">ブラック</span></p></div>
     </article>
 
     <article class="model">
       <div class="model-img"><img src="images/relaxis_re0004-c1-fit_1600_900.jpg" alt="Re0004 カラー01" loading="lazy"></div>
       <div class="model-head"><p class="model-name">Re0004</p><p class="model-spec">ヘキサゴン（六角形） ／ サイズ49</p></div>
       <details class="model-more"><summary>くわしく見る</summary><h3 class="model-catch">時を重ねたような、深い色味。</h3><p class="model-text">ヘキサゴン型（六角形）を、やわらかな線で仕上げた形です。アンティークゴールドや筋目仕上げのゴールドに、ブラウンの耳にかかる部分を合わせました。ヴィンテージのような温かみと、チタンならではの軽さを両立しています。</p></details>
-      <div class="model-colors"><p class="colors-label"><span class="en">COLOR</span><small>フレームの色／耳にかかる部分の色</small></p><div class="swatches"><button type="button" class="sw is-active sw--shippo" data-img="images/relaxis_re0004-c1-fit_1600_900.jpg" style="--t:#2E3230;--f:#5E5E5C;--d:#1E1E1E;" data-frame="カラー1" data-tip="ダークグレー" aria-label="01 カラー1／ダークグレー" aria-pressed="true"><span class="sw-no">01</span></button><button type="button" class="sw" data-img="images/relaxis_re0004-c2-fit_1600_900.jpg" style="--t:#5A3A2A;--f:#7A5544;" data-frame="アンティークゴールド" data-tip="ダークブラウン" aria-label="02 アンティークゴールド／ダークブラウン" aria-pressed="false"><span class="sw-no">02</span></button><button type="button" class="sw" data-img="images/relaxis_re0004-c3-fit_1600_900.jpg" style="--t:#5A3A2A;--f:#D2BA9E;" data-frame="ゴールド・筋目仕上げ" data-tip="ダークブラウン" aria-label="03 ゴールド・筋目仕上げ／ダークブラウン" aria-pressed="false"><span class="sw-no">03</span></button></div><p class="sw-name"><span class="c-frame">カラー1</span><span class="c-tip">ダークグレー</span></p></div>
+      <div class="model-colors"><p class="colors-label"><span class="en">COLOR</span><small>フレームの色／耳にかかる部分の色</small></p><div class="swatches"><button type="button" data-cta-location="lineup_color" class="sw is-active" data-img="images/relaxis_re0004-c1-fit_1600_900.jpg" style="--t:#2E3230;--f:#5E5E5C;" data-frame="アンティークグレー" data-tip="グレー" aria-label="01 アンティークグレー" aria-pressed="true"><span class="sw-no">01</span></button><button type="button" data-cta-location="lineup_color" class="sw" data-img="images/relaxis_re0004-c2-fit_1600_900.jpg" style="--t:#5A3A2A;--f:#7A5544;" data-frame="アンティークゴールド" data-tip="ブラウン" aria-label="02 アンティークゴールド" aria-pressed="false"><span class="sw-no">02</span></button><button type="button" data-cta-location="lineup_color" class="sw" data-img="images/relaxis_re0004-c3-fit_1600_900.jpg" style="--t:#5A3A2A;--f:#D2BA9E;" data-frame="シャーリングゴールド" data-tip="ブラウン" aria-label="03 シャーリングゴールド" aria-pressed="false"><span class="sw-no">03</span></button></div><p class="sw-name"><span class="c-frame">アンティークグレー</span><span class="c-tip">グレー</span></p></div>
     </article>
     </div>
     <div class="lu-ctrl"><button type="button" class="lu-btn lu-prev" aria-label="前の品番"></button><p class="lu-count"><span class="lu-now">01</span><span class="lu-bar"><i></i></span><span>04</span></p><button type="button" class="lu-btn lu-next" aria-label="次の品番"></button></div>
@@ -821,8 +1275,8 @@ body{font-feature-settings:normal}
 
   <!-- ひと息（写真＋言葉） -->
   <div class="band">
-    <img class="fade band-img" src="images/relaxis_scene-book-glasses_1408_768.png" alt="メガネをかけて本を読む女性">
-    <p class="band-copy band-copy--v fade">仕事の日も　休日も</p>
+    <img class="fade band-img" src="images/relaxis_scene-book-glasses_1408_768.webp" alt="メガネをかけて本を読む女性">
+    <p class="band-copy band-copy--v fade"><span class="bc-1">仕事の日も</span><span class="bc-2">休日も</span></p>
   </div>
 
   <!-- ディテール（提供価値の4つの柱） -->
@@ -834,24 +1288,24 @@ body{font-feature-settings:normal}
     </div>
 
     <div class="detail fade">
-      <div class="detail-img detail-img--tall detail-img--hinge"><img src="images/relaxis_detail-hinge_1536_2730.png" alt="マットゴールドの智（ちょうつがいまわり）のアップ"></div>
+      <div class="detail-img detail-img--tall detail-img--hinge"><img src="images/relaxis_detail-hinge_900_1600.webp" alt="マットゴールドの智（ちょうつがいまわり）のアップ"></div>
       <p class="detail-num">01</p>
       <h3 class="detail-title">クラシックなデザイン</h3>
       <p class="detail-text">形は、昔から長く愛されてきたクラシックなデザインです。伝統工芸の七宝の風合いを現代の技術で再現した樹脂七宝や、細かな筋目を入れた仕上げ（シャーリング）など、細かな部分まで丁寧に仕上げました。</p>
     </div>
 
     <div class="detail fade">
-      <div class="detail-img"><img src="images/relaxis_detail-side_1536_2034.png" alt="横から見たテンプル"></div>
+      <div class="detail-img"><img src="images/relaxis_detail-side_900_999.webp" alt="横から見たテンプル"></div>
       <p class="detail-num">02</p>
       <h3 class="detail-title"><span class="nb">しなやかに曲がる</span><span class="nb">βチタン</span></h3>
       <p class="detail-text">レンズを囲むリム部分には軽いチタンを、耳にかけるテンプル部分には、しなやかに曲がるβチタンを使っています。仕事の場にも、休日の服装にも、自然になじみます。</p>
     </div>
 
     <div class="detail fade">
-      <div class="detail-img detail-img--tall"><img src="images/relaxis_detail-tip_1536_2730.png" alt="ファイテンのロゴが入った耳にかかる部分"></div>
+      <div class="detail-img detail-img--tall"><img src="images/relaxis_detail-tip_900_1600.webp" alt="ファイテンのロゴが入った耳にかかる部分"></div>
       <p class="detail-num">03</p>
       <h3 class="detail-title"><span class="nb">かける</span><span class="nb">リカバリーサポート</span></h3>
-      <p class="detail-text">メガネが顔に触れる、鼻あてと耳にかかる先端部分。この2か所に、世界のトップアスリートからも信頼を集める「ミクロチタンボール」を採用しています。</p>
+      <p class="detail-text">鼻あてと耳にかかる部分に、ファイテン社の独自技術「ミクロチタンボール」を採用。身に着けることで、お顔回りのリラックスとリカバリーをサポートします。</p>
       <div class="must">
         <p>・本商品はファイテン社の独自技術を取り入れたコラボレーション商品です。</p>
         <p>・この商品のノーズパッドおよびモダン部分にファイテン社の水溶化メタル技術を採用しており、この技術を用いた商品を身に着けることでカラダのリラックスとリカバリーをサポートします。</p>
@@ -864,16 +1318,41 @@ body{font-feature-settings:normal}
   <!-- CTA -->
   <section class="sec cta" id="shop">
     <div class="duo">
-      <figure class="duo-a fade"><img src="images/relaxis_scene-man-glasses-v2_1376_768.png" alt="メガネをかけた男性の横顔"></figure>
-      <figure class="duo-b fade"><img src="images/relaxis_scene-woman-up-re0002_1376_768.png" alt="Re0002をかけてほほえむ女性"></figure>
+      <!-- 12/9 男性のアップはやめる（Iさん）
+      <figure class="duo-a fade"><img src="images/relaxis_scene-man-glasses-v2_1376_768.webp" alt="メガネをかけた男性の横顔"></figure> -->
+      <figure class="duo-b fade"><img src="images/relaxis_scene-woman-up-re0002_900_502.webp" alt="Re0002をかけてほほえむ女性"></figure>
     </div>
     <p class="cta-lead fade">いつもの自分のままで</p>
     <h2 class="cta-title fade">日常の軸に<br>リカバリーサポート</h2>
     <p class="cta-text fade">店頭では、アイメガネのスタッフが<br>お顔に合わせて、かけ具合を<br>丁寧に調整いたします。</p>
     <div class="cta-btns fade">
-      <a class="btn btn--main" href="#">お近くの店舗をさがす</a>
-      <a class="btn btn--sub" href="#">来店予約をする</a>
+      <a class="btn btn--main" href="#shop-search" data-cta-location="final_cta">お近くの店舗をさがす</a>
     </div>
+  </section>
+
+  <!-- 12/9 店舗セクション（ウィンターLPの店舗検索を移植・絞り込みと浮かぶバーはなし・本庄南を含む全38店） -->
+  <section class="sec shop" id="shop-search">
+    <div class="sec-head">
+      <p class="sec-label en fade">Shop</p>
+      <h2 class="sec-title fade">アイメガネ 全38店舗</h2>
+    </div>
+    <p class="shop-note fade">※WEB予約は3日後以降の日程から。<br>お急ぎの方はお電話でどうぞ</p>
+
+    <div class="shop-search fade">
+      <button type="button" class="shop-geo" id="shopGeoBtn" data-cta-location="search_geo" onclick="searchByLocation()">現在地からさがす</button>
+      <p class="shop-or"><span>または郵便番号で</span></p>
+      <div class="shop-zip">
+        <span class="shop-zip-mark">〒</span>
+        <input type="text" id="zip1" maxlength="3" placeholder="330" class="shop-zip-in" inputmode="numeric" autocomplete="off" aria-label="郵便番号の前3桁">
+        <span class="shop-zip-sep">-</span>
+        <input type="text" id="zip2" maxlength="4" placeholder="0846" class="shop-zip-in shop-zip-in--lg" inputmode="numeric" autocomplete="off" aria-label="郵便番号の後4桁(任意)">
+        <button type="button" class="shop-zip-btn" data-cta-location="search_submit" onclick="searchShop()">検索</button>
+      </div>
+    </div>
+
+    <div class="shop-tabs" id="shopPrefTabs"></div>
+    <p id="shop-count" class="shop-count" style="display:none;" role="status" aria-live="polite"></p>
+    <div id="shop-results" class="shop-results"></div>
   </section>
 
   <footer class="footer footer--co">
@@ -889,16 +1368,55 @@ body{font-feature-settings:normal}
 </main>
 
 <script>
-// FVの切りかえ（7秒ごと）
+// FVの切りかえ（12/9：7秒→5秒に早める・右下の印を押して切りかえられる）
 (function(){
   var slides = document.querySelectorAll('.fv-slide');
   var nums = document.querySelectorAll('.fv-num span:not(.bar)');
-  var i = 0;
-  setInterval(function(){
-    slides[i].classList.remove('is-active'); nums[i].classList.remove('now');
-    i = (i + 1) % slides.length;
-    slides[i].classList.add('is-active'); nums[i].classList.add('now');
-  }, 7000);
+  var i = 0, timer;
+  function go(n){
+    slides[i].classList.remove('is-active'); nums[i].classList.remove('now'); nums[i].setAttribute('aria-current','false');
+    i = n;
+    slides[i].classList.add('is-active'); nums[i].classList.add('now'); nums[i].setAttribute('aria-current','true');
+  }
+  function start(){ clearInterval(timer); timer = setInterval(function(){ go((i + 1) % slides.length); }, 5000); }
+  nums.forEach(function(el, n){
+    el.setAttribute('role','button'); el.setAttribute('tabindex','0');
+    el.setAttribute('aria-label', (n + 1) + '枚目の写真を見る');
+    el.addEventListener('click', function(){ if (n !== i) go(n); start(); });
+    el.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); el.click(); } });
+  });
+  start();
+  window.fvStop = function(){ clearInterval(timer); };
+})();
+
+// 12/10 FV：スクロールしたら男性に切りかえ（写真は止まったまま）→そのあと下へ進む
+(function(){
+  var fv = document.querySelector('.fv'), hold = document.querySelector('.fv-hold');
+  var nums = document.querySelectorAll('.fv-num span:not(.bar)');
+  if (!fv || !hold || !nums.length) return;
+  var last = -1;
+  function onScroll(){
+    var h = hold.offsetHeight; if (!h) return;
+    var p = (window.scrollY - (fv.getBoundingClientRect().top + window.scrollY)) / h;
+    var want = p > 0.15 ? 1 : (p < 0.02 ? 0 : last);
+    if (want !== last && want >= 0) { last = want; if (!nums[want].classList.contains('now')) nums[want].click(); if (want === 1 && window.fvStop) window.fvStop(); }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+})();
+
+// 12/9 セクション全体がふわっと出る（落ち着いた見え方に）
+(function(){
+  var secs = document.querySelectorAll('#concept, #lineup, .band, #details, #shop, #shop-search');
+  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  secs.forEach(function(s){ s.classList.add('sec-in'); });
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+  }, { threshold: 0, rootMargin: '0px 0px -12% 0px' });
+  secs.forEach(function(s){ io.observe(s); });
+  // ページ内リンクで飛んだときは、飛び先を先に出しておく
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(){ var t = document.querySelector(a.getAttribute('href')); if (t) t.classList.add('is-in'); });
+  });
 })();
 
 // ふわっと表示
@@ -961,6 +1479,8 @@ document.addEventListener('click', function (e) {
     var m=e.target.closest('.lu .model'); if(!m||e.target.closest('.sw')) return;
     if(!e.target.closest('.model-img,.model-head')) return;
     var more=m.querySelector('.model-more');
+    /* 12/10 LINE UPは1列なのでモーダルをやめ、その場で開く（くわしく＋の行だけ） */
+    if(m.closest('#lineup')){ if(e.target.closest('.model-head')){ more.open=!more.open; } return; }
     box.innerHTML='<div class="model-img">'+m.querySelector('.model-img img').outerHTML+'</div>'+m.querySelector('.model-head').outerHTML+m.querySelector('.model-colors').outerHTML+more.querySelector('.model-catch').outerHTML+more.querySelector('.model-text').outerHTML;
     box.querySelector('img').removeAttribute('loading');
     d.showModal();
@@ -968,16 +1488,150 @@ document.addEventListener('click', function (e) {
   d.querySelector('.mdl-close').addEventListener('click',function(){d.close();});
   d.addEventListener('click',function(e){ if(e.target===d) d.close(); });
 })();
-</script><a class="float-shop" href="#shop">お近くの店舗をさがす</a>
+</script><div class="float-shop"><a href="#shop-search" data-cta-location="floating">お近くの店舗をさがす</a></div>
 <script>
 /* 12/7 右下の「店舗をさがす」：FVが見えている間と、最後のCTAが見えている間は出さない */
 (function(){
-  var btn=document.querySelector('.float-shop'), fv=document.querySelector('.fv'), cta=document.getElementById('shop');
-  if(!btn||!fv||!cta||!('IntersectionObserver' in window)) return;
-  var fvOn=true, ctaOn=false;
-  function upd(){ btn.classList.toggle('is-show', !fvOn && !ctaOn); }
+  var btn=document.querySelector('.float-shop'), fv=document.querySelector('.fv'), cta=document.getElementById('shop'), sh=document.getElementById('shop-search');
+  if(!btn||!fv||!cta||!sh||!('IntersectionObserver' in window)) return;
+  var fvOn=true, ctaOn=false, shOn=false; /* 12/9 店舗セクションが見えている間も出さない */
+  function upd(){ btn.classList.toggle('is-show', !fvOn && !ctaOn && !shOn); }
   new IntersectionObserver(function(es){ fvOn=es[0].isIntersecting; upd(); }).observe(fv);
   new IntersectionObserver(function(es){ ctaOn=es[0].isIntersecting; upd(); }).observe(cta);
+  new IntersectionObserver(function(es){ shOn=es[0].isIntersecting; upd(); }).observe(sh);
 })();
-</script></body>
+</script>
+<script>
+/* 12/9 店舗検索（ウィンターLPから移植・データは公式サイトで確認済みのもの＋本庄南大通り店） */
+const SHOPS = [
+  { name:'アイメガネ本店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/01_honten.webp', zip:'331', addr:'〒331-8760 埼玉県さいたま市北区宮原町1-505-1', web:'https://www.aimegane.com/qualification/6395/', tel:'048-668-0001', lat:35.937226, lng:139.613603, products:'メガネ・コンタクト・補聴器', qualifications:'1級眼鏡作製技能士・眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー・深視力測定', },
+  { name:'アイメガネ与野イオン店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/02_yono_aeon.webp', zip:'338', addr:'〒338-0004 埼玉県さいたま市中央区本町西5-2-9', web:'https://www.aimegane.com/qualification/6938/', tel:'048-851-0001', lat:35.890863, lng:139.612513, products:'メガネ・補聴器', qualifications:'1級眼鏡作製技能士・眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー・防音室完備', },
+  { name:'アイメガネ与野本町店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/04_yonohonmachi.webp', zip:'338', addr:'〒338-0003 埼玉県さいたま市中央区本町東1-6-3', web:'https://www.aimegane.com/qualification/7355/', tel:'048-852-0001', lat:35.878821, lng:139.622358, products:'メガネ・コンタクト・補聴器', qualifications:'眼鏡作製技能士', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー・防音室完備', },
+  { name:'アイメガネ南浦和店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/1-南浦和外観修正.jpg', zip:'336', addr:'〒336-0017 埼玉県さいたま市南区南浦和3-2-5', web:'https://www.aimegane.com/qualification/6340/', tel:'048-885-0001', lat:35.846721, lng:139.669621, products:'メガネ・コンタクト・補聴器', qualifications:'1級眼鏡作製技能士・眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー・防音室完備', },
+  { name:'アイメガネ岩槻駅前通り店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/岩槻店舗外観写真.jpg', zip:'339', addr:'〒339-0055 埼玉県さいたま市岩槻区東町1-12', web:'https://www.aimegane.com/qualification/7356/', tel:'048-757-0001', lat:35.947905, lng:139.695562, products:'メガネ・コンタクト・補聴器', qualifications:'1級眼鏡作製技能士・眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー・深視力測定', },
+  { name:'アイメガネ上尾東口駅前店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/06_ageo.webp', zip:'362', addr:'〒362-0036 埼玉県上尾市宮本町4-18', web:'https://www.aimegane.com/qualification/7153/', tel:'048-773-0001', lat:35.97386, lng:139.587324, products:'メガネ・コンタクト・補聴器', qualifications:'眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー', },
+  { name:'アイメガネ鴻巣東駅通り店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/IMG_0363.jpg', zip:'365', addr:'〒365-0039 埼玉県鴻巣市東2-6-2', web:'https://www.aimegane.com/qualification/6939/', tel:'048-542-0001', lat:36.0637, lng:139.5241, products:'メガネ・コンタクト・補聴器', qualifications:'眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー・深視力測定・防音室完備', },
+  { name:'アイメガネ鴻巣ウニクス店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/25_kounosu_uniqus.webp', zip:'369', addr:'〒369-0116 埼玉県鴻巣市北新宿225-1', web:'https://www.aimegane.com/qualification/7358/', tel:'048-547-0001', lat:36.112509, lng:139.436912, products:'メガネ・コンタクト・補聴器', qualifications:'眼鏡作製技能士', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー', },
+  { name:'アイメガネ熊谷ティアラ店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/08_kumgaya.webp', zip:'360', addr:'〒360-0037 埼玉県熊谷市筑波3-202', web:'https://www.aimegane.com/qualification/7359/', tel:'048-525-0001', lat:36.139479, lng:139.389063, products:'メガネ・コンタクト・補聴器', qualifications:'眼鏡作製技能士', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー', },
+  { name:'アイメガネ深谷上柴西店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/202506改装深谷上芝.jpg', zip:'366', addr:'〒366-0052 埼玉県深谷市上柴町西3-7-9', web:'https://www.aimegane.com/qualification/6681/', tel:'048-572-0001', lat:36.18414, lng:139.300285, products:'メガネ・コンタクト・補聴器', qualifications:'1級眼鏡作製技能士・眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー・深視力測定・防音室完備', },
+  { name:'アイメガネ本庄南大通り店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/10_honjo.webp', zip:'367', addr:'〒367-0044 埼玉県本庄市見福3-13-12', web:'https://www.aimegane.com/shop/saitama/673/', tel:'0495-21-0001', lat:36.2394, lng:139.1917, noBtn:true },
+  { name:'アイメガネ富士見鶴馬店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/14_fujimi.webp', zip:'354', addr:'〒354-0021 埼玉県富士見市鶴馬1-25-1', web:'https://www.aimegane.com/qualification/7158/', tel:'049-251-0001', lat:35.851697, lng:139.541735, products:'メガネ・コンタクト・補聴器', qualifications:'1級眼鏡作製技能士・眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー・深視力測定', },
+  { name:'アイメガネ川越的場店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/kawagoematoba-1.jpg', zip:'350', addr:'〒350-1101 埼玉県川越市的場823-1', web:'https://www.aimegane.com/qualification/7159/', tel:'049-233-0001', lat:35.914154, lng:139.42809, products:'メガネ・コンタクト・補聴器', qualifications:'1級眼鏡作製技能士・眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー・深視力測定', },
+  { name:'アイメガネ坂戸にっさい店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/IMG_7521.jpg', zip:'350', addr:'〒350-0269 埼玉県坂戸市にっさい花みず木3-11-2', web:'https://www.aimegane.com/qualification/6940/', tel:'049-280-0001', lat:35.969359, lng:139.368666, products:'メガネ・コンタクト・補聴器', qualifications:'1級眼鏡作製技能士・眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー', },
+  { name:'アイメガネ東松山松本町店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/東松山2026.jpg', zip:'355', addr:'〒355-0014 埼玉県東松山市松本町2-7-1', web:'https://www.aimegane.com/qualification/7361/', tel:'0493-27-0001', lat:36.039377, lng:139.41351, products:'メガネ・コンタクト・補聴器', qualifications:'眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー', },
+  { name:'アイメガネ嵐山バイパス店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/19_ranzan.webp', zip:'355', addr:'〒355-0215 埼玉県比企郡嵐山町平澤2610', web:'https://www.aimegane.com/qualification/7362/', tel:'0493-61-0001', lat:36.044584, lng:139.314798, products:'メガネ・コンタクト・補聴器', qualifications:'眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー・深視力測定', },
+  { name:'アイメガネ小川大塚店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/21_ogawa.webp', zip:'355', addr:'〒355-0328 埼玉県比企郡小川町大塚541-1', web:'https://www.aimegane.com/qualification/7363/', tel:'0493-73-0001', lat:36.058609, lng:139.254464, products:'メガネ・コンタクト・補聴器', qualifications:'1級眼鏡作製技能士・眼鏡作製技能士・認定補聴器技能者', facilities:'AIフィッティングミラー', },
+  { name:'アイメガネ寄居店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/22_yorii.webp', zip:'369', addr:'〒369-1203 埼玉県大里郡寄居町寄居1615-1', web:'https://www.aimegane.com/qualification/7364/', tel:'048-580-0001', lat:36.120921, lng:139.186708, products:'メガネ・コンタクト・補聴器', qualifications:'眼鏡作製技能士', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー・防音室完備', },
+  { name:'アイメガネ日高店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/16_hidaka.webp', zip:'350', addr:'〒350-1231 埼玉県日高市鹿山301-6', web:'https://www.aimegane.com/qualification/5078/', tel:'042-986-0001', lat:35.896285, lng:139.337031, products:'メガネ・コンタクト・補聴器', qualifications:'1級眼鏡作製技能士・眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー・防音室完備', },
+  { name:'アイメガネイオンタウン毛呂山店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/26_aeontown_moroyama.webp', zip:'350', addr:'〒350-0436 埼玉県入間郡毛呂山町川角58-3', web:'https://www.aimegane.com/qualification/6941/', tel:'049-293-0001', lat:35.946429, lng:139.311799, products:'メガネ・コンタクト・補聴器', qualifications:'眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー・防音室完備', },
+  { name:'アイメガネ秩父中宮地店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/23_chichibu.webp', zip:'368', addr:'〒368-0022 埼玉県秩父市中宮地町5-7', web:'https://www.aimegane.com/qualification/6682/', tel:'0494-21-0001', lat:36.0043, lng:139.08865, products:'メガネ・コンタクト・補聴器', qualifications:'1級眼鏡作製技能士・眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー・深視力測定・防音室完備', },
+  { name:'アイメガネ川口赤井店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-3.jpg', zip:'334', addr:'〒334-0073 埼玉県川口市赤井4-16-19', web:'https://www.aimegane.com/qualification/7154/', tel:'048-280-0001', lat:35.829315, lng:139.738067, products:'メガネ・コンタクト・補聴器', qualifications:'眼鏡作製技能士', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー', },
+  { name:'アイメガネエキア谷塚店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/28_ekiayatuka.webp', zip:'340', addr:'〒340-0028 埼玉県草加市谷塚1-1-23', web:'https://www.aimegane.com/qualification/7156/', tel:'048-924-0001', lat:35.81447, lng:139.799081, products:'メガネ・コンタクト・補聴器', qualifications:'眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー・深視力測定・防音室完備', },
+  { name:'アイメガネ三郷南口駅前通り店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/11_misato_minamiguchi.webp', zip:'341', addr:'〒341-0024 埼玉県三郷市三郷1-27-7', web:'https://www.aimegane.com/qualification/7360/', tel:'048-949-0002', lat:35.841637, lng:139.881253, products:'メガネ・コンタクト・補聴器', qualifications:'眼鏡作製技能士', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー', },
+  { name:'アイメガネ新越谷店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/27_shinkosigaya.webp', zip:'343', addr:'〒343-0857 埼玉県越谷市新越谷1-70-1', web:'https://www.aimegane.com/qualification/6133/', tel:'048-990-0001', lat:35.872129, lng:139.781357, products:'メガネ・コンタクト・補聴器', qualifications:'眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー・防音室完備', },
+  { name:'アイメガネ蓮田関山店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/05_hasuda.webp', zip:'349', addr:'〒349-0121 埼玉県蓮田市関山2-6-13', web:'https://www.aimegane.com/qualification/7152/', tel:'048-764-0001', lat:35.989131, lng:139.646368, products:'メガネ・コンタクト・補聴器', qualifications:'1級眼鏡作製技能士・眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー', },
+  { name:'アイメガネ幸手エムズタウン店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/12_satte.webp', zip:'340', addr:'〒340-0155 埼玉県幸手市上高野824', web:'https://www.aimegane.com/qualification/7157/', tel:'0480-44-0001', lat:36.066043, lng:139.71615, products:'メガネ・コンタクト・補聴器', qualifications:'1級眼鏡作製技能士・眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー・防音室完備', },
+  { name:'アイメガネ羽生店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/13_hanyu.webp', zip:'348', addr:'〒348-0053 埼玉県羽生市南7-1-1', web:'https://www.aimegane.com/qualification/6937/', tel:'048-563-0001', lat:36.166224, lng:139.537497, products:'メガネ・コンタクト・補聴器', qualifications:'眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー', },
+  { name:'アイメガネ小平小川町店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/kodaira.png', zip:'187', addr:'〒187-0032 東京都小平市小川町2-1328', web:'https://www.aimegane.com/qualification/6683/', tel:'042-347-6877', lat:35.73041, lng:139.473441, products:'メガネ・コンタクト・補聴器', qualifications:'1級眼鏡作製技能士・眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー', },
+  { name:'アイメガネザ・マーケットプレイス東大和店', photo:'https://www.aimegane.com/wp-content/uploads/2024/10/IMG_7097-修正.jpg', zip:'207', addr:'〒207-0021 東京都東大和市立野3-1344-1', web:'https://www.aimegane.com/qualification/6684/', tel:'042-843-7011', lat:35.751, lng:139.442, products:'メガネ・コンタクト・補聴器', qualifications:'1級眼鏡作製技能士・眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー・防音室完備', },
+  { name:'アイメガネ町田木曽店', photo:'https://www.aimegane.com/wp-content/uploads/2025/12/町田木曽外観.jpg', zip:'194', addr:'〒194-0036 東京都町田市木曽東3-8-1', web:'https://www.aimegane.com/qualification/7679/', tel:'042-724-0201', lat:35.561476, lng:139.425796, products:'メガネ・コンタクト・補聴器', qualifications:'1級眼鏡作製技能士・眼鏡作製技能士', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー・防音室完備', },
+  { name:'アイメガネおもちゃのまち西口店', photo:'https://www.aimegane.com/wp-content/uploads/2025/10/omocha-2-1.jpg', zip:'321', addr:'〒321-0206 栃木県下都賀郡壬生町あけぼの町5-5', web:'https://www.aimegane.com/qualification/7678/', tel:'0282-85-0001', lat:36.47107, lng:139.825802, products:'メガネ・コンタクト・補聴器', qualifications:'眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー・防音室完備', },
+  { name:'アイメガネ宇都宮錦店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/31_utunomiyanisiki.webp', zip:'321', addr:'〒321-0967 栃木県宇都宮市錦3-9-11', web:'https://www.aimegane.com/qualification/7433/', tel:'028-627-0001', lat:36.574698, lng:139.89493, products:'メガネ・コンタクト・補聴器', qualifications:'眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー・防音室完備', },
+  { name:'アイメガネ今市センショープラザ店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/32_imaichi.webp', zip:'321', addr:'〒321-2405 栃木県日光市芹沼1448-1', web:'https://www.aimegane.com/qualification/6680/', tel:'0288-23-0001', lat:36.741119, lng:139.70774, products:'メガネ・コンタクト・補聴器', qualifications:'眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー', },
+  { name:'アイメガネ八千代台ユアエルム店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/35_yachiyodai.webp', zip:'276', addr:'〒276-0032 千葉県八千代市八千代台東1-1-10', web:'https://www.aimegane.com/qualification/7365/', tel:'047-485-0001', lat:35.700303, lng:140.073005, products:'メガネ・コンタクト・補聴器', qualifications:'1級眼鏡作製技能士・眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー・防音室完備', },
+  { name:'アイメガネ古河イオン店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/36_kogaaeon.webp', zip:'306', addr:'〒306-0012 茨城県古河市旭町1-2-17', web:'https://www.aimegane.com/qualification/7366/', tel:'0280-33-0001', lat:36.197244, lng:139.716929, products:'メガネ・コンタクト・補聴器', qualifications:'1級眼鏡作製技能士・眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー', },
+  { name:'アイメガネ藤岡店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/fujioka-2.jpg', zip:'375', addr:'〒375-0024 群馬県藤岡市藤岡937-1', web:'https://www.aimegane.com/qualification/7367/', tel:'0274-22-0001', lat:36.253775, lng:139.074382, products:'メガネ・コンタクト・補聴器', qualifications:'眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー', },
+  { name:'アイメガネ焼津石津店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/38_yaizu.webp', zip:'425', addr:'〒425-0041 静岡県焼津市石津3-19-16', web:'https://www.aimegane.com/qualification/7369/', tel:'054-656-0001', lat:34.843318, lng:138.31291, products:'メガネ・コンタクト・補聴器', qualifications:'眼鏡作製技能士・認定補聴器技能者', facilities:'調節機能解析装置(アコモレフ)常設店・AIフィッティングミラー・深視力測定', },
+];
+const ZIP_CENTERS = {
+  '100':[35.685,139.753],'101':[35.698,139.770],'102':[35.689,139.744],'103':[35.685,139.781],'104':[35.669,139.769],'105':[35.658,139.751],'106':[35.655,139.730],'107':[35.663,139.729],'108':[35.642,139.750],'110':[35.712,139.777],'111':[35.710,139.800],'112':[35.721,139.745],'113':[35.720,139.762],'114':[35.751,139.733],'115':[35.775,139.720],'116':[35.736,139.762],'120':[35.776,139.804],'121':[35.786,139.822],'130':[35.703,139.814],'131':[35.711,139.821],'132':[35.708,139.878],'133':[35.709,139.868],'134':[35.677,139.875],'135':[35.652,139.819],'136':[35.669,139.826],'140':[35.609,139.731],'141':[35.625,139.729],'142':[35.611,139.715],'143':[35.605,139.729],'144':[35.561,139.716],'145':[35.587,139.688],'146':[35.562,139.675],'150':[35.658,139.702],'151':[35.677,139.701],'152':[35.633,139.699],'153':[35.640,139.693],'154':[35.648,139.670],'155':[35.659,139.659],'156':[35.641,139.643],'157':[35.653,139.629],'158':[35.608,139.643],'160':[35.694,139.703],'161':[35.708,139.715],'162':[35.699,139.725],'163':[35.690,139.692],'164':[35.694,139.666],'165':[35.706,139.665],'166':[35.700,139.640],'167':[35.705,139.622],'168':[35.684,139.634],'169':[35.704,139.702],'170':[35.733,139.712],'171':[35.728,139.714],'173':[35.751,139.709],'174':[35.752,139.686],'175':[35.777,139.686],'176':[35.736,139.652],'177':[35.734,139.627],'178':[35.731,139.605],'179':[35.757,139.616],'180':[35.705,139.580],'181':[35.684,139.568],'182':[35.651,139.545],'183':[35.680,139.479],'184':[35.698,139.481],'185':[35.702,139.464],'186':[35.738,139.438],'187':[35.729,139.478],'188':[35.722,139.455],'189':[35.763,139.477],'190':[35.696,139.414],'191':[35.659,139.339],'192':[35.663,139.338],'193':[35.640,139.339],'194':[35.559,139.437],'195':[35.635,139.441],'196':[35.800,139.386],'197':[35.795,139.348],'198':[35.799,139.210],'201':[35.697,139.546],'202':[35.714,139.548],'203':[35.756,139.544],'204':[35.799,139.478],'205':[35.785,139.391],'206':[35.650,139.442],'207':[35.754,139.436],'208':[35.717,139.407],'211':[35.571,139.664],'212':[35.538,139.697],'213':[35.606,139.577],'214':[35.592,139.556],'215':[35.559,139.563],'216':[35.579,139.542],'220':[35.453,139.634],'221':[35.485,139.605],'222':[35.504,139.627],'223':[35.539,139.635],'224':[35.537,139.592],'225':[35.531,139.545],'226':[35.515,139.522],'227':[35.544,139.495],'230':[35.521,139.702],'231':[35.442,139.642],'232':[35.430,139.620],'233':[35.393,139.586],'234':[35.398,139.553],'235':[35.384,139.615],'236':[35.365,139.638],'237':[35.339,139.657],'238':[35.275,139.661],'239':[35.281,139.678],'240':[35.451,139.582],'241':[35.493,139.508],'243':[35.438,139.343],'245':[35.475,139.527],'250':[35.265,139.154],'252':[35.530,139.387],'253':[35.331,139.406],'254':[35.322,139.341],'257':[35.301,139.148],'270':[35.771,139.918],'271':[35.781,139.901],'272':[35.724,139.932],'273':[35.697,139.983],'274':[35.697,140.027],'275':[35.687,140.027],'276':[35.722,140.101],'277':[35.864,139.962],'278':[35.820,139.912],'279':[35.642,139.900],'290':[35.495,140.124],'295':[35.082,140.111],'296':[35.168,140.166],'298':[35.134,140.283],'299':[35.519,140.222],'300':[35.976,140.140],'301':[35.908,140.027],'302':[35.931,139.989],'305':[36.103,140.117],'306':[36.178,139.698],'307':[36.193,139.742],'308':[36.177,139.997],'309':[36.108,140.136],'310':[36.343,140.448],'311':[36.373,140.408],'312':[36.384,140.478],'313':[36.385,140.540],'314':[36.028,140.487],'315':[36.118,140.407],'316':[36.383,140.564],'317':[36.517,140.663],'318':[36.569,140.651],'319':[36.394,140.443],'320':[36.553,139.876],'321':[36.554,139.889],'322':[36.726,139.853],'323':[36.370,139.731],'324':[36.962,139.910],'325':[36.979,139.919],'326':[36.380,139.605],'327':[36.333,139.569],'328':[36.381,139.671],'329':[36.575,139.799],'330':[35.903,139.665],'331':[35.942,139.623],'332':[35.828,139.743],'333':[35.861,139.748],'334':[35.823,139.765],'335':[35.796,139.685],'336':[35.847,139.671],'337':[35.924,139.701],'338':[35.883,139.635],'339':[35.949,139.686],'340':[35.813,139.803],'341':[35.819,139.866],'342':[35.987,139.799],'343':[35.875,139.795],'344':[35.899,139.716],'345':[36.075,139.741],'346':[36.080,139.657],'347':[36.140,139.600],'348':[36.171,139.549],'349':[35.994,139.674],'350':[35.931,139.471],'351':[35.795,139.591],'352':[35.796,139.570],'353':[35.814,139.578],'354':[35.846,139.543],'355':[36.032,139.408],'356':[35.869,139.557],'357':[35.850,139.317],'358':[35.878,139.534],'359':[35.784,139.432],'360':[36.139,139.395],'361':[36.056,139.497],'362':[35.974,139.596],'363':[36.008,139.566],'364':[35.994,139.554],'365':[36.066,139.522],'366':[36.185,139.288],'367':[36.248,139.199],'368':[36.007,139.085],'369':[36.117,139.203],'370':[36.322,139.006],'371':[36.390,139.061],'372':[36.311,139.325],'373':[36.302,139.371],'374':[36.256,139.192],'375':[36.256,139.077],'376':[36.402,139.333],'377':[36.480,138.996],'378':[36.644,139.061],'379':[36.467,138.879],'380':[36.649,138.195],'381':[36.605,138.195],'400':[35.664,138.568],'410':[35.119,138.906],'411':[35.117,138.907],'412':[35.240,138.937],'413':[34.975,138.934],'414':[34.968,139.099],'415':[34.761,138.946],'416':[35.121,138.685],'417':[35.172,138.610],'418':[35.216,138.612],'419':[35.315,138.252],'420':[34.975,138.383],'421':[34.866,138.274],'422':[34.944,138.425],'423':[34.974,138.485],'424':[35.012,138.488],'425':[34.863,138.318],'426':[34.897,138.260],'427':[34.816,138.232],'428':[34.987,138.149],'429':[34.761,137.961],'430':[34.710,137.727],'431':[34.712,137.721],'432':[34.710,137.714],'433':[34.760,137.751],'434':[34.776,137.811],'435':[34.720,137.775],'436':[34.801,137.999],'437':[34.786,138.039],'438':[34.728,137.852],'439':[34.790,138.012],'440':[34.773,137.389]
+};
+const shopState={pref:'',mode:'initial',lastLat:null,lastLng:null,lastLabel:''};
+function getPref(s){ const m=s.addr.match(/(北海道|東京都|京都府|大阪府|[一-龠]{2,3}県)/); return m?m[0]:''; }
+function filteredShops(){ return SHOPS.filter(s=>!shopState.pref||getPref(s)===shopState.pref); }
+function renderPrefTabs(){
+  const wrap=document.getElementById('shopPrefTabs'); if(!wrap)return;
+  const order=[],counts={};
+  SHOPS.forEach(s=>{const p=getPref(s); if(!(p in counts)){counts[p]=0;order.push(p);} counts[p]++;});
+  let h=`<button type="button" class="shop-tab${shopState.pref===''?' is-on':''}" onclick="selectPref('')">すべて<span class="shop-tab-n">${SHOPS.length}</span></button>`;
+  order.forEach(p=>{h+=`<button type="button" class="shop-tab${shopState.pref===p?' is-on':''}" onclick="selectPref('${p}')">${p}<span class="shop-tab-n">${counts[p]}</span></button>`;});
+  wrap.innerHTML=h;
+}
+function selectPref(p){ shopState.pref=p; renderPrefTabs(); refreshResults(); }
+function refreshResults(){ if(shopState.mode==='search'&&shopState.lastLat!=null){ renderSearchResult(shopState.lastLat,shopState.lastLng,shopState.lastLabel); } else { showInitialShops(); } }
+function haversineKm(a,b,c,d){ const r=x=>x*Math.PI/180; const R=6371; const dl=r(c-a), dg=r(d-b); const h=Math.sin(dl/2)**2+Math.cos(r(a))*Math.cos(r(c))*Math.sin(dg/2)**2; return 2*R*Math.asin(Math.sqrt(h)); }
+/* 〒は1行目・番地の数字は途中で切らない／GTMの電話自動リンク対策で〒の後ろ4桁をspanで区切る */
+function addrHtml(a){ return a.replace(/^〒(\d{3})-(\d{4})\s*/,'〒$1<span>-$2</span><br>').replace(/([0-9\-]+)$/,'<span class="nw">$1</span>'); }
+function mapLink(s){ const q=encodeURIComponent(s.name+' '+s.addr.replace(/〒\d{3}-\d{4}\s*/,'')); return `<a href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener" class="shop-map" data-cta-location="store_map">地図・営業時間を見る</a>`; }
+/* 12/9 本庄南（FC）は予約のしくみが別なのでボタンなし・電話番号を文字で出すだけ */
+function telLine(s){ return s.noBtn?`<p class="shop-card-tel">TEL ${s.tel}</p>`:''; }
+function btns(s){ if(s.noBtn) return ''; return `<div class="shop-btns">
+  <a href="${s.web}" target="_blank" rel="noopener" class="shop-btn-web" data-cta-location="store_web">WEB予約</a>
+  <a href="tel:${s.tel.replace(/-/g,'')}" class="shop-btn-tel" data-cta-location="store_tel">電話予約<span class="shop-btn-tel-num">${s.tel}</span></a>
+</div>`; }
+function dist(s){ return s.distanceKm!=null?`<p class="shop-card-dist">お住まいから約 ${s.distanceKm.toFixed(1)} km</p>`:''; }
+function renderShops(list){ return list.map(s=>`<div class="shop-card"><p class="shop-card-name">${s.name}</p><p class="shop-card-addr">${addrHtml(s.addr)}</p>${telLine(s)}${mapLink(s)}${dist(s)}${btns(s)}</div>`).join(''); }
+function renderNear(s){ return `<div class="shop-card shop-card--near">${s.photo?`<div class="shop-card-photo"><img src="${s.photo}" alt="${s.name}" loading="lazy"></div>`:''}<div class="shop-card-body"><p class="shop-card-badge">いちばん近い店舗</p><p class="shop-card-name">${s.name}</p><p class="shop-card-addr">${addrHtml(s.addr)}</p>${telLine(s)}${mapLink(s)}${dist(s)}${btns(s)}</div></div>`; }
+function moreBlock(rest){ return rest.length?`<div class="shop-list shop-more-list" id="shopMoreList">${renderShops(rest)}</div><button type="button" class="shop-more" id="shopMoreBtn" onclick="toggleMoreShops()">もっと見る（${rest.length}店舗）</button>`:''; }
+function showInitialShops(){
+  shopState.mode='initial';
+  const shops=filteredShops();
+  document.getElementById('shop-count').style.display='none';
+  document.getElementById('shop-results').innerHTML = shops.length===0
+    ? '<p class="shop-empty">選択した都道府県に店舗がありません。</p>'
+    : `<div class="shop-list">${renderShops(shops.slice(0,4))}</div>${moreBlock(shops.slice(4))}`;
+}
+function toggleMoreShops(){
+  const list=document.getElementById('shopMoreList'), btn=document.getElementById('shopMoreBtn');
+  const open=list.classList.toggle('is-open');
+  btn.textContent=open?'閉じる':`もっと見る（${list.children.length}店舗）`;
+}
+async function fetchZipCoord(zip7){
+  try{
+    const res=await fetch(`https://geoapi.heartrails.com/api/json?method=searchByPostal&postal=${zip7}`);
+    const data=await res.json(); const loc=data?.response?.location?.[0];
+    if(loc&&loc.x&&loc.y) return {lat:parseFloat(loc.y),lng:parseFloat(loc.x),addr:`${loc.prefecture}${loc.city}${loc.town}`};
+  }catch(e){}
+  return null;
+}
+function renderSearchResult(lat,lng,label,scroll){
+  shopState.mode='search'; shopState.lastLat=lat; shopState.lastLng=lng; shopState.lastLabel=label;
+  const resEl=document.getElementById('shop-results'), countEl=document.getElementById('shop-count');
+  const ranked=filteredShops().map(s=>({...s,distanceKm:haversineKm(lat,lng,s.lat,s.lng)})).sort((a,b)=>a.distanceKm-b.distanceKm);
+  countEl.style.display='block';
+  countEl.innerHTML=`${label}<small class="shop-count-note">※距離は直線距離です。実際の道のりとは異なる場合があります。</small>`;
+  resEl.innerHTML = ranked.length===0
+    ? '<p class="shop-empty">選択した都道府県に店舗がありません。<br>「すべて」を選ぶか、別の都道府県をお試しください。</p>'
+    : `${renderNear(ranked[0])}<div class="shop-list" style="margin-top:12px">${renderShops(ranked.slice(1,4))}</div>${moreBlock(ranked.slice(4))}`;
+  if(scroll) countEl.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function searchByLocation(){
+  const btn=document.getElementById('shopGeoBtn'), countEl=document.getElementById('shop-count');
+  if(!navigator.geolocation){ countEl.style.display='block'; countEl.textContent='お使いの環境では現在地を取得できません。郵便番号でおさがしください。'; return; }
+  btn.disabled=true; countEl.style.display='block'; countEl.textContent='現在地を取得中…'; document.getElementById('shop-results').innerHTML='';
+  navigator.geolocation.getCurrentPosition(
+    pos=>{ btn.disabled=false; renderSearchResult(pos.coords.latitude,pos.coords.longitude,'現在地から近い順',true); },
+    ()=>{ btn.disabled=false; countEl.textContent='現在地を取得できませんでした。郵便番号でおさがしください。'; showInitialShops(); countEl.style.display='block'; },
+    {timeout:10000});
+}
+async function searchShop(){
+  const z1=document.getElementById('zip1').value.trim(), z2=document.getElementById('zip2').value.trim(), zip=z1+z2;
+  const countEl=document.getElementById('shop-count'), resEl=document.getElementById('shop-results');
+  if(zip.length<3){ showInitialShops(); return; }
+  if(zip.length===7){
+    countEl.style.display='block'; countEl.textContent='位置情報を取得中…'; resEl.innerHTML='';
+    const c=await fetchZipCoord(zip);
+    if(c){ renderSearchResult(c.lat,c.lng,`<span class="shop-count-zip">〒${z1}-${z2}</span>（${c.addr}）から近い順`,true); return; }
+  }
+  const center=ZIP_CENTERS[z1];
+  if(!center){ countEl.style.display='block'; countEl.textContent='この郵便番号の位置情報が見つかりませんでした。'; resEl.innerHTML='<p class="shop-empty">別の番号をお試しいただくか、「すべて」から店舗をおさがしください。</p>'; return; }
+  renderSearchResult(center[0],center[1],`<span class="shop-count-zip">〒${z1}${z2?'-'+z2:''}</span> から近い順`,true);
+}
+document.getElementById('zip1').addEventListener('input',function(){ if(this.value.length>=3) document.getElementById('zip2').focus(); });
+document.getElementById('zip1').addEventListener('keydown',function(e){ if(e.key!=='Enter')return; e.preventDefault(); if(this.value.trim().length>=3) searchShop(); else document.getElementById('zip2').focus(); });
+document.getElementById('zip2').addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); searchShop(); } });
+renderPrefTabs();
+showInitialShops();
+</script>
+</body>
 </html>
