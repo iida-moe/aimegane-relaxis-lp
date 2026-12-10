@@ -1175,6 +1175,10 @@ body{font-feature-settings:normal}
 /* 12/10 スマホ：白帯のロゴと追従ボタンをもう一段大きく */
 @media (max-width:1023px){.sp-bar{height:68px !important;padding-top:8px;gap:18px !important}.sp-bar a img{height:27px !important}.sp-bar > img[alt="phiten"]{height:22px !important}.sp-bar .x{font-size:17px !important}.main{padding-top:68px !important}section[id]{scroll-margin-top:68px !important}.fv-pin{top:68px !important}
 .float-shop{padding:12px 24px calc(12px + env(safe-area-inset-bottom)) !important}.float-shop a{max-width:311px !important;padding:15px 0 !important;font-size:15px !important;letter-spacing:.14em !important}}
+/* 12/10 臙脂の帯はLINE UPの外・上に置く */
+.lu-band{position:relative;z-index:1;margin:64px 24px 0;padding:10px 12px;background:#6E2430;color:#fff;text-align:center;font-size:15px;font-weight:500;letter-spacing:.12em;line-height:1.5}
+@media (max-width:767px){.lu-band{margin:64px 32px 0}}
+.lu-band + .sec.lineup{padding-top:64px !important}
 </style>
 <!-- 12/9 日本語フォントは Zen Kaku Gothic New（Google Fonts）に変更・Adobe Fonts（秀英角ゴシック銀 kit ohs7zvf）は外した -->
 <style>
@@ -1303,11 +1307,13 @@ body{font-feature-settings:normal}
     <figure class="concept-photo fade"><img src="images/relaxis_fv-man-glasses_1600_873.webp" alt="メガネをかけて窓辺でコーヒーを飲む男性"></figure> -->
   </section>
 
+  <!-- 12/10 LINE UPの上（セクションの外）：臙脂の帯 -->
+  <p class="lu-band fade">新発売・アイメガネ独占販売</p>
+
   <!-- ラインナップ -->
   <section class="sec lineup" id="lineup">
     <div class="sec-head">
-      <p class="sec-label en fade">Line up</p>
-      <p class="lu-band fade">新発売・アイメガネ独占販売</p>    </div>
+      <p class="sec-label en fade">Line up</p>    </div>
     <div class="lu fade">
     <div class="lu-track" tabindex="0" aria-label="ラインナップ（左右にスワイプ）">
     <article class="model">
